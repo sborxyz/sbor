@@ -1,20 +1,22 @@
 {
-  "fixing": "2026-11-28T08:31:02Z",
+  "fixing": "2026-11-29T08:31:03Z",
   "utilization": {
-    "Zest V2|USDCx": 73.05,
+    "Zest V2|USDCx": 72.89,
     "Granite|USDCx": 16.14,
-    "Zest V2|USDh": 24.34,
-    "Zest V2|sBTC": 75.22,
-    "Zest V2|stSTX": 4.85,
-    "Zest V2|STX": 84.18
+    "Zest V2|USDh": 22.28,
+    "Zest V2|sBTC": 75.14,
+    "Zest V2|stSTX": 4.86,
+    "Zest V2|STX": 84.51
   },
   "announced": {
-    "inversion:USDCx:Granite:Zest V2": "2026-11-28",
+    "inversion:USDCx:Granite:Zest V2": "2026-11-29",
     "utilup:Zest V2:STX": "2026-11-22"
   },
   "firsts": {
     "termavg:SBOR-USD:d30": "2026-10-01",
     "termavg:BTC-COLLATERAL-USD:d30": "2026-11-12",
-    "termavg:SBOR-BTC:d30": "2026-11-14"
+    "termavg:SBOR-BTC:d30": "2026-11-14",
+    "termavg:SBOR-USD:d90": "2026-11-29",
+    "termavg:SBOR-STX:d90": "2026-11-29"
   }
 }
