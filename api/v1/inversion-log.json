@@ -172,8 +172,8 @@
   },
   {
     "firstSeen": "2026-11-24T09:05:26Z",
-    "lastSeen": "2026-12-01T12:05:17Z",
-    "checks": 75,
+    "lastSeen": "2026-12-01T15:05:15Z",
+    "checks": 76,
     "maxEdgeBps": 15,
     "lastEdgeBps": 13,
     "status": "live",
