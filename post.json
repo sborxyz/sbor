@@ -1,17 +1,7 @@
 {
-  "fixing": "2026-12-01T08:31:06Z",
-  "comparedWith": "2026-11-30",
-  "top": {
-    "why": "INVERSION on USDCx: supply Zest V2 1.28% vs borrow Granite 1.15%",
-    "chars": 189,
-    "text": "USDCx is inverted across venues.\n\nSupplying at Zest V2 pays 1.28%. Borrowing the same asset at Granite costs 1.15%.\n\n+13 bps, before fees, gas and liquidation risk.\n\nsbor.xyz"
-  },
+  "fixing": "2026-12-02T08:13:14Z",
+  "comparedWith": "2026-12-01",
+  "top": null,
   "otherCount": 0,
-  "drafts": [
-    {
-      "why": "INVERSION on USDCx: supply Zest V2 1.28% vs borrow Granite 1.15%",
-      "chars": 189,
-      "text": "USDCx is inverted across venues.\n\nSupplying at Zest V2 pays 1.28%. Borrowing the same asset at Granite costs 1.15%.\n\n+13 bps, before fees, gas and liquidation risk.\n\nsbor.xyz"
-    }
-  ]
+  "drafts": []
 }
