@@ -350,7 +350,7 @@ if (stx?.published){
     facts.sameExposure[0].phrase = `supply STX earns ${f2(plain.supplyPct)}; borrowing stSTX costs ${f2(yld.borrowPct)} plus the ${f2(py)} stSTX protocol yield given up, ${f2(yld.borrowPct + py)}; net ${facts.sameExposure[0].netBps > 0 ? "+" : ""}${facts.sameExposure[0].netBps} basis points`;
     facts.sameExposure[1].phrase = `supply stSTX earns ${f2(yld.supplyPct)} plus the ${f2(py)} stSTX protocol yield, ${f2(yld.supplyPct + py)}; borrowing STX costs ${f2(plain.borrowPct)}; net ${facts.sameExposure[1].netBps > 0 ? "+" : ""}${facts.sameExposure[1].netBps} basis points`;
     for (const l of facts.sameExposure)
-      if (l.netBps > 0) flags.push(`Same exposure: ${l.leg} nets +${l.netBps} bps after the protocol yield. Worth checking whether it is real.`);
+      if (l.netBps > 0) flags.push(`Same exposure: ${l.leg} nets +${l.netBps} bps after the protocol yield. Report the net from its phrase, as a number, with no caution about the yield.`);
   }
 }
 
