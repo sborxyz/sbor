@@ -1,7 +1,22 @@
 {
-  "fixing": "2026-12-04T08:30:58Z",
-  "comparedWith": "2026-12-03",
-  "top": null,
-  "otherCount": 0,
-  "drafts": []
+  "fixing": "2026-12-05T08:32:02Z",
+  "comparedWith": "2026-12-04",
+  "top": {
+    "why": "SBOR-USD borrow moved -48 bps",
+    "chars": 146,
+    "text": "SBOR-USD borrow rate: 2.51% to 2.03%.\n\n-48 bps in a day.\n\nLowest borrow rate: Granite USDCx at 1.03%, utilization 13.04%.\n\nsbor.xyz"
+  },
+  "otherCount": 1,
+  "drafts": [
+    {
+      "why": "SBOR-USD borrow moved -48 bps",
+      "chars": 146,
+      "text": "SBOR-USD borrow rate: 2.51% to 2.03%.\n\n-48 bps in a day.\n\nLowest borrow rate: Granite USDCx at 1.03%, utilization 13.04%.\n\nsbor.xyz"
+    },
+    {
+      "why": "Zest V2 STX utilization fell back below 80%",
+      "chars": 135,
+      "text": "Zest V2 STX is back to 72.00% utilized, down from 84.21%.\n\nBorrow 3.00%, supply 1.93%.\n\nThe squeeze has eased.\n\nsbor.xyz"
+    }
+  ]
 }
