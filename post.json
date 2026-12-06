@@ -1,22 +1,17 @@
 {
-  "fixing": "2026-12-05T08:32:02Z",
-  "comparedWith": "2026-12-04",
+  "fixing": "2026-12-06T08:30:50Z",
+  "comparedWith": "2026-12-05",
   "top": {
-    "why": "SBOR-USD borrow moved -48 bps",
-    "chars": 146,
-    "text": "SBOR-USD borrow rate: 2.51% to 2.03%.\n\n-48 bps in a day.\n\nLowest borrow rate: Granite USDCx at 1.03%, utilization 13.04%.\n\nsbor.xyz"
+    "why": "PoX cycle 147 to 148",
+    "chars": 143,
+    "text": "Reward cycle 148 settled.\n\n9.22 BTC paid to STX stackers, against 522,930,962 STX locked.\n\nSBOR-PoX: 10.22% to 10.53%.\n\nsbor.xyz"
   },
-  "otherCount": 1,
+  "otherCount": 0,
   "drafts": [
     {
-      "why": "SBOR-USD borrow moved -48 bps",
-      "chars": 146,
-      "text": "SBOR-USD borrow rate: 2.51% to 2.03%.\n\n-48 bps in a day.\n\nLowest borrow rate: Granite USDCx at 1.03%, utilization 13.04%.\n\nsbor.xyz"
-    },
-    {
-      "why": "Zest V2 STX utilization fell back below 80%",
-      "chars": 135,
-      "text": "Zest V2 STX is back to 72.00% utilized, down from 84.21%.\n\nBorrow 3.00%, supply 1.93%.\n\nThe squeeze has eased.\n\nsbor.xyz"
+      "why": "PoX cycle 147 to 148",
+      "chars": 143,
+      "text": "Reward cycle 148 settled.\n\n9.22 BTC paid to STX stackers, against 522,930,962 STX locked.\n\nSBOR-PoX: 10.22% to 10.53%.\n\nsbor.xyz"
     }
   ]
 }

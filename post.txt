@@ -1,25 +1,15 @@
-SBOR post drafts, fixing 2026-12-05T08:32:02Z
-Compared with 2026-12-04
+SBOR post drafts, fixing 2026-12-06T08:30:50Z
+Compared with 2026-12-05
 
-2 things worth saying. Pick one. Do not post more than one a day.
+1 thing worth saying. Pick one. Do not post more than one a day.
 
---- 1. SBOR-USD borrow moved -48 bps (146 chars)
+--- 1. PoX cycle 147 to 148 (143 chars)
 
-SBOR-USD borrow rate: 2.51% to 2.03%.
+Reward cycle 148 settled.
 
--48 bps in a day.
+9.22 BTC paid to STX stackers, against 522,930,962 STX locked.
 
-Lowest borrow rate: Granite USDCx at 1.03%, utilization 13.04%.
-
-sbor.xyz
-
---- 2. Zest V2 STX utilization fell back below 80% (135 chars)
-
-Zest V2 STX is back to 72.00% utilized, down from 84.21%.
-
-Borrow 3.00%, supply 1.93%.
-
-The squeeze has eased.
+SBOR-PoX: 10.22% to 10.53%.
 
 sbor.xyz
 
