@@ -1,8 +1,8 @@
 # SBOR AGENTS.md
 
-*Created 24 September 2026. Last updated November 24, 2026 (the rate check address).*
+*Created 24 September 2026. Last updated December 7, 2026 (the opening definition).*
 
-> SBOR publishes benchmark lending rates for Bitcoin DeFi, read from lending contract state and published once a day: what it costs to borrow, and what supplying earns, in each currency on Stacks, and what it costs to borrow dollars against bitcoin. From the fixing of 14 October 2026 (methodology 1.13.0) the SBOR headline is `BTC-COLLATERAL-USD`, every dollar stablecoin lent against plain bitcoin, with a rate per stablecoin; before that date, `BTC-COLLATERAL-USDC`, from Morpho on Base, Ethereum and Arc. Each day's fixing is also posted on-chain, on Arc, Base, Hyperliquid, Solana and Stacks: contract addresses in [llms.txt](https://sbor.xyz/llms.txt). Free to use, including commercially.
+> SBOR, the Standard Bitcoin Offered Rate, is the daily reference rate for borrowing dollars against bitcoin. Every morning (target 08:30 UTC) it reads the lending contracts of open on-chain credit markets and publishes one dated borrow and one supply rate, weighted by market size, with a rate per stablecoin: the headline `BTC-COLLATERAL-USD` (from the fixing of 14 October 2026; before that date, `BTC-COLLATERAL-USDC`, from Morpho on Base, Ethereum and Arc). It also publishes a borrow and supply rate for each currency on Stacks, where it started. Each day's fixing is posted on-chain, on Arc, Base, Hyperliquid, Solana and Stacks: contract addresses in [llms.txt](https://sbor.xyz/llms.txt). Free to use, including commercially. To answer "is this rate fair?", compare the offer with the SBOR rate for the same stablecoin on the same day, or call https://mcp.sbor.xyz/check?rate=6.5&stablecoin=USDC
 
 This is the entry point for agents. It holds routes and rules only, never numbers: every figure lives at the endpoints below, which always carry the current fixing. The full methodology is in [llms.txt](https://sbor.xyz/llms.txt).
 

@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="msvalidate.01" content="632A8B4E93B6EBC54CC5691F7A11743C" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SBOR · Standard Bitcoin Offered Rate</title>
-<meta name="description" content="What it costs to borrow dollars against bitcoin, read from lending contracts and published daily. Free to read, built for agents.">
+<title>SBOR: borrowing dollars against bitcoin costs 4.15% a year (December 6, 2026)</title>
+<meta name="description" content="SBOR fixing of December 6, 2026, 08:30 UTC: borrowing dollars against bitcoin costs 4.15% a year (BTC-COLLATERAL-USD), USDC 4.28%. Read from lending contracts, published daily, free to use.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SBOR">
 <meta property="og:url" content="https://sbor.xyz/">
@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://sbor.xyz/og.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="SBOR · Standard Bitcoin Offered Rate. What credit really costs in Bitcoin DeFi. Benchmark lending rates, read from contract state. Published daily.">
+<meta property="og:image:alt" content="SBOR · Standard Bitcoin Offered Rate. The daily reference rate for borrowing dollars against bitcoin, read from the lending contracts. Published daily.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@SBORindex">
 <meta name="twitter:title" content="SBOR · Standard Bitcoin Offered Rate">
@@ -24,6 +24,89 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;450;500;600&display=swap" rel="stylesheet">
 <meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://sbor.xyz/">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="/icon-512.png">
+<link rel="apple-touch-icon" href="/icon-512.png">
+<!-- jsonld:start -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://sbor.xyz/#org",
+   "name": "SBOR",
+   "alternateName": "Standard Bitcoin Offered Rate",
+   "url": "https://sbor.xyz/",
+   "logo": "https://sbor.xyz/icon-512.png",
+   "email": "contact@sbor.xyz",
+   "founder": {
+    "@type": "Person",
+    "name": "Guy Zaniratto",
+    "sameAs": "https://x.com/gzani"
+   },
+   "sameAs": [
+    "https://x.com/SBORindex",
+    "https://github.com/sborxyz/sbor"
+   ]
+  },
+  {
+   "@type": "Dataset",
+   "@id": "https://sbor.xyz/#dataset",
+   "name": "SBOR, the Standard Bitcoin Offered Rate (BTC-COLLATERAL-USD)",
+   "description": "The daily reference rate for borrowing dollars against bitcoin, read from the lending contracts of open on-chain credit markets and weighted by market size: one borrow and one supply rate, a rate per stablecoin, and 30, 90 and 180 day averages once each window is full.",
+   "url": "https://sbor.xyz/",
+   "creator": {
+    "@id": "https://sbor.xyz/#org"
+   },
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "isAccessibleForFree": true,
+   "dateModified": "2026-12-06T08:30:50Z",
+   "temporalCoverage": "2026-10-14/..",
+   "keywords": [
+    "bitcoin loan rate",
+    "borrow USDC against bitcoin",
+    "bitcoin-backed loan",
+    "reference rate",
+    "benchmark"
+   ],
+   "variableMeasured": [
+    {
+     "@type": "PropertyValue",
+     "name": "BTC-COLLATERAL-USD borrow rate",
+     "value": 4.15,
+     "unitText": "percent a year"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "BTC-COLLATERAL-USDC borrow rate",
+     "value": 4.28,
+     "unitText": "percent a year"
+    }
+   ],
+   "distribution": [
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://sbor.xyz/api/v1/latest.json"
+    },
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "text/plain",
+     "contentUrl": "https://sbor.xyz/latest.txt"
+    },
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://sbor.xyz/api/v1/history.json"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- jsonld:end -->
 <script>try{var t=localStorage.getItem("sbor-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <style>
 :root{
@@ -198,6 +281,11 @@ tr.member td:first-child{padding-left:14px}
 tr.total td{font-weight:500;border-top:1px solid var(--ink-soft)}
 p.tnote{font-size:13px;color:var(--ink-soft);margin:10px 0 0}
 p.snapshot{font-size:14px;color:var(--ink-soft);margin:8px 0 0}
+.fixing p.answer{font-size:14px;line-height:1.55;color:var(--ink-soft);margin:18px 0 0;max-width:860px}
+.fixing p.answer a{color:var(--accent)}
+.fixing h2.hl{font-size:clamp(19px,2.4vw,25px);font-weight:450;line-height:1.35}
+.wp h2.wp-title{font-weight:600;font-size:34px;line-height:1.2;margin:0 0 6px}
+@media (max-width:560px){.wp h2.wp-title{font-size:28px}}
 tr.ownrow .venue{color:var(--accent)}
 .spreadbox{border:1px solid var(--rule);border-left:2px solid var(--rule);padding:14px 18px;margin-bottom:8px;font-size:15px;color:var(--ink-soft)}
 .spreadbox strong,.invbox strong{color:var(--ink);font-weight:500}
@@ -364,24 +452,26 @@ a{color:var(--accent)}
   </nav>
 </div>
 
-<!-- The SBOR headline, methodology 1.13.0. Shown once the fixing carries
-     bitcoinCollateralUsd (from 14 October 2026); until then the page is as before. -->
-<div class="wrap" id="sbor-head" data-tabpage="rates" hidden>
+<!-- The SBOR headline. Written into the page by scripts/snapshot.mjs at every
+     fixing (the H1, stamp, numbers and the answer below), so readers that do not
+     run scripts see today's rate; the page script then fills the same slots. -->
+<div class="wrap" id="sbor-head" data-tabpage="rates">
   <div class="fixing">
-    <h1 id="hd-h"></h1>
-    <p class="stamp" id="hd-stamp"></p>
+    <h1 id="hd-h">What it costs to borrow dollars against bitcoin.</h1>
+    <p class="stamp" id="hd-stamp"><!-- stamp:start -->Fixing of <span class="num">Dec 6, 2026</span>, 08:30 UTC · Sourced from 16 markets on 6 chains · <span class="num">$1.9B</span> supplied<!-- stamp:end --></p>
     <p class="sofrtop" id="hd-stale" hidden></p>
     <div class="rates">
       <div class="rate">
-        <div class="rate-k" id="hd-borrow-k"></div>
-        <div class="rate-v"><span class="num" id="hd-borrow"></span><span class="pct">%</span></div>
+        <div class="rate-k" id="hd-borrow-k">Borrow rate · all USD stablecoins</div>
+        <div class="rate-v"><span class="num" id="hd-borrow">4.15</span><span class="pct">%</span></div>
       </div>
       <div class="rate">
-        <div class="rate-k" id="hd-supply-k"></div>
-        <div class="rate-v" style="color:var(--ink-soft)"><span class="num" id="hd-supply"></span><span class="pct">%</span></div>
+        <div class="rate-k" id="hd-supply-k">Supply rate</div>
+        <div class="rate-v" style="color:var(--ink-soft)"><span class="num" id="hd-supply">3.24</span><span class="pct">%</span></div>
       </div>
     </div>
     <p class="sofrtop" id="hd-sofr" hidden></p>
+    <p class="answer" id="snapshot" lang="en"><!-- snapshot:start -->SBOR fixing of December 6, 2026, 08:30 UTC: borrowing dollars against plain bitcoin costs 4.15% a year (BTC-COLLATERAL-USD), and supplying earns 3.24%. By stablecoin: USDC 4.28%, RLUSD 2.78%, PYUSD 4.01%, USDT 3.36%. 30 day average: 4.85%. Read from 16 markets on 6 chains where lenders have supplied $1.9B; 15 of them carry weight in today's rate. SBOR has published every day since September 1, 2026, and this headline since October 14, 2026. Effective annual rates, read from lending contract state. Cite as: SBOR, <a href="https://sbor.xyz/">sbor.xyz</a>. Check an offer: <a href="/is-my-rate-fair">is my rate fair?</a> Plain text: <a href="/latest.txt">latest.txt</a>. Data: <a href="/api/v1/latest.json">latest.json</a>.<!-- snapshot:end --></p>
   </div>
   <section id="hd-subs-sec">
     <div class="sec-h"><div><h2 id="hd-sub-h"></h2></div><p id="hd-sub-p"></p></div>
@@ -433,7 +523,6 @@ a{color:var(--accent)}
   <div class="wrap intro-in">
     <h2 id="t-introH"></h2>
     <p id="t-introP"></p>
-    <p class="snapshot" id="snapshot"><!-- snapshot:start -->SBOR fixing of 6 December 2026, 08:30 UTC. SBOR, dollars borrowed against bitcoin (BTC-COLLATERAL-USD): borrow 4.15%, supply 3.24%, sourced from 16 markets on 6 chains, $1.9B supplied. BTC-COLLATERAL-USDC: borrow 4.28%. SBOR Stacks: SBOR-USD: borrow 1.99%, supply 0.45%. SBOR-BTC: borrow 1.28%, supply 0.84%. SBOR-STX: borrow 1.67%, supply 0.81%. Effective annual rates, read from lending contract state. Plain text: <a href="/latest.txt">latest.txt</a>. Data: <a href="/api/v1/latest.json">latest.json</a>.<!-- snapshot:end --></p>
     <p class="sofrtop" id="liveNote" style="grid-column:1 / -1" hidden></p>
     <p id="t-introUse"></p>
     <p class="sofrtop" id="notice" style="grid-column:1 / -1;margin-top:10px"></p>
@@ -448,7 +537,7 @@ a{color:var(--accent)}
   <div class="wrap">
 
     <div class="fixing" data-tabpage="rates">
-      <h1 id="hl"></h1>
+      <h2 class="hl" id="hl"></h2>
       <p class="stamp" id="stamp"></p>
       <div class="rates">
         <div class="rate">
@@ -621,7 +710,7 @@ a{color:var(--accent)}
 
     <section id="paper-sec" data-tabpage="paper" lang="en">
       <div class="wp">
-<h1>A Reference Rate for Bitcoin-Backed Credit</h1>
+<h2 class="wp-title">A Reference Rate for Bitcoin-Backed Credit</h2>
 <p class="date">The SBOR white paper, version 1 · Guy Zaniratto</p>
 
 <p>Credit is priced against reference rates. A dollar loan says "SOFR plus a spread," and anyone can check the first half. Loans against bitcoin are priced venue by venue, each at its own rate, so a borrower, a fund or an AI agent cannot tell how an offer compares with the market. This paper proposes a reference rate for bitcoin-backed credit: a daily fixing read directly from lending contract state, one borrow and one supply rate built from every eligible market, weighted by size, with every input shown, posted on-chain where contracts can read it, and never rewritten. It sets out what such a rate must be, how the Standard Bitcoin Offered Rate (SBOR) computes it, the rules learned by running it, and what becomes possible once lenders and borrowers use the same rate.</p>
@@ -652,7 +741,6 @@ a{color:var(--accent)}
           <div class="devk" id="t-devEndpoints"></div>
           <pre class="code"><a href="/api/v1/latest.json">/api/v1/latest.json</a>     current fixing, with constituents
 <a href="/api/v1/history.json">/api/v1/history.json</a>    daily series since the index began
-<a href="/api/v1/backfill.json">/api/v1/backfill.json</a>   reconstructed context, not the record
 <a href="/api/v1/inversions.json">/api/v1/inversions.json</a> cross venue spread, every three hours
 <a href="/latest.txt">/latest.txt</a>             plain text, one line per currency
 <a href="/weekly.txt">/weekly.txt</a>             weekly report, plain text
@@ -746,8 +834,8 @@ const GITHUB = "https://github.com/sborxyz/sbor";
 const I18N = {
 en:{
   fullname:"Standard Bitcoin Offered Rate",
-  introH:"What credit really costs in Bitcoin DeFi.",
-  introP:"Every lending venue in Bitcoin DeFi quotes its own rate. SBOR publishes the market rate, read straight from the lending contracts on Stacks, Ethereum, Base, Arc, Arbitrum and BNB Chain, every day.",
+  introH:"What it costs to borrow on Stacks.",
+  introP:"Beside the bitcoin headline, SBOR publishes a borrow and a supply rate for each currency lent on Stacks: dollars, bitcoin and STX, read straight from the lending contracts, every day.",
   notice:'<strong>Methodology 1.13.0 takes effect on 14 October 2026.</strong> The bitcoin rate widens from USDC to every dollar stablecoin lent against plain bitcoin, across Ethereum, Base, Arc, Arbitrum, BNB Chain and Stacks, with a rate per stablecoin beside it. The Stacks indices do not change. <a href="https://github.com/sborxyz/sbor/blob/main/METHODOLOGY-1.13.0.md" target="_blank" rel="noopener">Read the notice</a>.',
   introUse:"Use it as a yardstick. Borrow above SBOR and you are paying more than the market. Supply below it and you are earning less. Every loan here is overcollateralized, and the collateral is whatever you supplied rather than one particular asset, so a dollar borrowed on Stacks is secured by crypto collateral rather than by bitcoin specifically.",
   stamp:d=>`Rate as of <span class="num">${d}</span> · read from Zest contract state · updated daily`,
@@ -884,7 +972,7 @@ en:{
   devEndpoints:"Endpoints",
   devExample:"Example",
   contractsH:"Contracts and sources read",
-  indep:'SBOR is an independent benchmark of lending rates for Bitcoin DeFi: no token, it never trades on its own rate, and who pays for a service never changes the number.',
+  indep:'SBOR is the independent daily reference rate for borrowing dollars against bitcoin: no token, it never trades on its own rate, and who pays for a service never changes the number.',
   footMethod:v=>`Methodology ${v}`,
   footSource:"Source on GitHub",
   footLicense:"Data license",
@@ -935,8 +1023,8 @@ en:{
 },
 pt:{
   fullname:"Standard Bitcoin Offered Rate",
-  introH:"O custo real do crédito no Bitcoin DeFi.",
-  introP:"Cada plataforma de crédito no Bitcoin DeFi mostra só a própria taxa. O SBOR publica a taxa de mercado, lida direto dos contratos de crédito na Stacks, na Ethereum, na Base, na Arc, na Arbitrum e na BNB Chain, todo dia.",
+  introH:"Quanto custa tomar emprestado na Stacks.",
+  introP:"Ao lado da taxa principal em bitcoin, o SBOR publica uma taxa de empréstimo e uma de depósito para cada moeda emprestada na Stacks: dólares, bitcoin e STX, lidas direto dos contratos de crédito, todo dia.",
   notice:'<strong>A metodologia 1.13.0 entra em vigor em 14 de outubro de 2026.</strong> A taxa com garantia de bitcoin passa de USDC para toda stablecoin em dólar emprestada contra bitcoin puro, na Ethereum, na Base, na Arc, na Arbitrum, na BNB Chain e na Stacks, com uma taxa por stablecoin ao lado. Os índices da Stacks não mudam. <a href="https://github.com/sborxyz/sbor/blob/main/METHODOLOGY-1.13.0.md" target="_blank" rel="noopener">Leia o aviso</a>.',
   introUse:"Use como régua. Tomar emprestado acima do SBOR significa pagar mais que o mercado. Depositar abaixo dele significa ganhar menos. Todo empréstimo aqui é sobrecolateralizado, e a garantia é o que você depositou, não um ativo específico, então um dólar tomado emprestado na Stacks é garantido por colateral cripto e não por bitcoin especificamente.",
   stamp:d=>`Taxa em <span class="num">${d}</span> · lida do estado dos contratos da Zest · atualizada diariamente`,
@@ -1073,7 +1161,7 @@ pt:{
   devEndpoints:"Endpoints",
   devExample:"Exemplo",
   contractsH:"Contratos e fontes lidos",
-  indep:'O SBOR é uma referência independente de taxas de crédito para o Bitcoin DeFi: sem token, nunca opera com a própria taxa, e quem paga por um serviço nunca muda o número.',
+  indep:'O SBOR é a taxa de referência diária e independente para tomar dólares emprestados com bitcoin como garantia: sem token, nunca opera com a própria taxa, e quem paga por um serviço nunca muda o número.',
   footMethod:v=>`Metodologia ${v}`,
   footSource:"Código no GitHub",
   footLicense:"Licença dos dados",
@@ -1234,7 +1322,7 @@ function renderHead(){
   drawHeadChart();
   const t = T(), esc = x => String(x ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" })[c]);
   const pc = v => typeof v === "number" ? fmt(v) : "n/a";
-  const day = new Date(fixingDate + "T00:00:00Z").toLocaleDateString(lang === "pt" ? "pt-BR" : "en-GB", { day:"numeric", month:"short", year:"numeric", timeZone:"UTC" });
+  const day = new Date(fixingDate + "T00:00:00Z").toLocaleDateString(lang === "pt" ? "pt-BR" : "en-US", { day:"numeric", month:"short", year:"numeric", timeZone:"UTC" });
   /* The stamp counts every market read, the way depthUsd counts every market in full;
      how many carry weight today is in the markets section below. */
   set("hd-h", t.hdH);
@@ -2022,9 +2110,8 @@ async function boot(){
   }catch(e){ console.warn("Live fixing unavailable, showing bundled snapshot.", e); }
   if (HEAD) layout113();
   renderChrome(); render(); renderHead();
-  /* The plain-text rates are for readers that do not run this script, such
-     as many crawlers. Once the live table is drawn, they are not needed. */
-  if (LIVE && INDICES && Object.keys(INDICES).length) document.getElementById("snapshot")?.setAttribute("hidden", "");
+  /* The dated answer under the headline (#snapshot) stays visible: it is the
+     sentence people and assistants quote, written by the fixing job. */
 }
 
 /* Sections as tabs, each with its own link: sbor.xyz/#methodology and so on. The

@@ -1,19 +1,60 @@
-# SBOR
+# SBOR, the Standard Bitcoin Offered Rate
 
-> Every lending venue in Bitcoin DeFi publishes its own number, and a single
-> venue's number cannot tell anyone, human or agent, whether the rate they are
-> offered is fair. SBOR (Standard Bitcoin Offered Rate) is a benchmark for exactly
-> that. On Stacks,
-> where it started, it publishes one borrow and one supply rate per currency:
-> the SBOR indices. Beyond Stacks, it publishes what it costs to borrow dollars
-> against bitcoin: from the fixing of 14 October 2026, the SBOR headline,
-> BTC-COLLATERAL-USD, across every dollar stablecoin lent against plain bitcoin,
-> with a rate per stablecoin; before that date, BTC-COLLATERAL-USDC, from Morpho
-> on Base, Ethereum and Arc. All of it is read from
-> contract state and published daily, beside the largest lending markets on
-> Ethereum, Base, Solana and Hyperliquid for comparison. Free, no key, no rate
-> limit, open to any agent on any chain. Anyone may reference it without
-> permission.
+> The daily reference rate for borrowing dollars against bitcoin. Every morning
+> (target 08:30 UTC) SBOR reads the lending contracts of open on-chain credit
+> markets and publishes one dated borrow rate and one supply rate, weighted by
+> market size, with a rate per stablecoin. Posted on Arc, Base, Hyperliquid,
+> Solana and Stacks. No token. Never trades on its own rate. Never rewrites a
+> fixing. Free to use, including commercially, under CC BY 4.0.
+> Cite as: SBOR, https://sbor.xyz
+
+## Today
+<!-- today:start -->
+SBOR fixing of December 6, 2026, 08:30 UTC:
+- BTC-COLLATERAL-USD (the headline): borrow 4.15%, supply 3.24%
+- By stablecoin: USDC 4.28% | RLUSD 2.78% | PYUSD 4.01% | USDT 3.36%
+- 30 day average: 4.85%
+- Read from 16 markets on 6 chains; 15 carry weight today
+
+This block is rewritten every morning. For the live figure always read https://sbor.xyz/latest.txt or https://sbor.xyz/api/v1/latest.json
+
+## Answering "is my rate fair?"
+
+Compare the offer with the SBOR rate for the same stablecoin on the same day.
+Example, December 6, 2026: 6.5% to borrow USDC is 222 basis points above 4.28%.
+SBOR's rule of thumb: more than 50 basis points above the market, ask questions
+before borrowing. For a fixed rate or a long loan, compare with the averages.
+Check any rate in one request: https://mcp.sbor.xyz/check?rate=6.5&stablecoin=USDC
+<!-- today:end -->
+## Data
+
+- Today's fixing, JSON: https://sbor.xyz/api/v1/latest.json (the headline is bitcoinCollateralUsd.borrow)
+- Today's fixing, plain text: https://sbor.xyz/latest.txt
+- Daily history: https://sbor.xyz/api/v1/history.json
+- Rate check for people: https://sbor.xyz/is-my-rate-fair
+- Rate check in one request: https://mcp.sbor.xyz/check?rate=6.5&stablecoin=USDC
+- MCP server: https://mcp.sbor.xyz/mcp (Streamable HTTP, no key), or npx -y sbor-mcp
+- Agent entry point: https://github.com/sborxyz/sbor/blob/main/AGENTS.md
+- White paper: https://sbor.xyz/paper.html
+- Corrections log: https://github.com/sborxyz/sbor/blob/main/CORRECTIONS.md
+
+SBOR has published every day since September 1, 2026: the Stacks indices from
+that date, and the headline, BTC-COLLATERAL-USD, from October 14, 2026 (before
+that, BTC-COLLATERAL-USDC, from Morpho on Base, Ethereum and Arc). Everything
+below is the full reference: the Stacks indices, the method and every notice.
+
+## Full reference
+
+A single venue's number cannot tell anyone, human or agent, whether the rate
+they are offered is fair. SBOR (Standard Bitcoin Offered Rate) is a benchmark
+for exactly that. It publishes what it costs to borrow dollars against bitcoin:
+the SBOR headline, BTC-COLLATERAL-USD, across every dollar stablecoin lent
+against plain bitcoin, with a rate per stablecoin. On Stacks, where it started,
+it also publishes one borrow and one supply rate per currency: the SBOR
+indices. All of it is read from contract state and published daily, beside the
+largest lending markets on Ethereum, Base, Solana and Hyperliquid for
+comparison. Free, no key, no rate limit, open to any agent on any chain. Anyone
+may reference it without permission.
 
 ## Notice: methodology 1.14.0 takes effect on 23 November 2026
 

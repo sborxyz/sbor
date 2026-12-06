@@ -470,7 +470,7 @@ export async function bitcoinCollateral(granite = null, prev = null, today = new
   const usdcSum = usdcMs.reduce((a, m) => a + m.wsize, 0);
   const usdc = {
     label: "Bitcoin-collateral USDC",
-    kind: "the USDC rate under the SBOR headline (BTC-COLLATERAL-USD), methodology 1.13.0",
+    kind: "the USDC rate under the SBOR headline (BTC-COLLATERAL-USD), since methodology 1.13.0",
     note: "What it costs to borrow USDC against plain bitcoin: every eligible market lending USDC (or USDCx on Stacks) against cbBTC, WBTC, cirBTC or sBTC, priced by its own interest rate model, read from contract state, weighted by what is supplied times its phase-in. Markets added under methodology 1.13.0 entered at zero weight on 14 October 2026 and reach full weight over 30 days. depthUsd counts every market in full. Withheld when markets that could not be read carried a quarter or more of its weight when last read. Recording began on 25 September 2026.",
     ...(usdcOk && { borrow: usdcW.borrow, supply: usdcW.supply, utilization: usdcW.utilization, depthUsd: usdcW.depthUsd }),
     markets: usdcMs.map(m => ({ ...clean(m), weight: usdcSum ? round(m.wsize / usdcSum, 4) : 0 })),
@@ -481,7 +481,7 @@ export async function bitcoinCollateral(granite = null, prev = null, today = new
   const usd = {
     label: "SBOR",
     code: "BTC-COLLATERAL-USD",
-    kind: "the SBOR headline, methodology 1.13.0",
+    kind: "the SBOR headline, since methodology 1.13.0",
     effectiveFrom: EFFECTIVE,
     notice: "https://github.com/sborxyz/sbor/blob/main/METHODOLOGY-1.13.0.md",
     note: "What it costs to borrow dollars against bitcoin: every eligible market lending a dollar stablecoin against plain 1:1 bitcoin, priced by its own interest rate model, read from contract state, weighted by what is supplied times its phase-in. Markets added under methodology 1.13.0 entered at zero weight on 14 October 2026 and reach full weight over 30 days, so the rate glides rather than steps. depthUsd counts every market in full; weightedDepthUsd is what carries weight today. A rate per stablecoin is published once $25M or more of it is weighted in. Withheld when markets that could not be read carried a quarter or more of its weight when last read. continuity records that weight per market.",

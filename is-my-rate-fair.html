@@ -41,6 +41,8 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:v
 <title>Is my bitcoin loan rate fair? · SBOR</title>
 <meta name="description" content="Check any offer to borrow dollars against bitcoin against today's market rate, read from the lending contracts and published daily by SBOR. Free, with the date on every number.">
 <link rel="canonical" href="https://sbor.xyz/is-my-rate-fair">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="/icon-512.png">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Is my bitcoin loan rate fair?">
 <meta property="og:description" content="Compare any offer to borrow dollars against bitcoin with today's market rate, read from the lending contracts.">
@@ -48,22 +50,48 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:v
 <meta property="og:image" content="https://sbor.xyz/og.png?v=3">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://sbor.xyz/og.png?v=3">
+<!-- faqld:start -->
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "Is my rate to borrow USDC against bitcoin fair?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Compare it with today's market rate for the same stablecoin. SBOR publishes what it costs to borrow dollars against plain bitcoin every day, read from the lending contracts, with a rate per stablecoin. An offer more than 50 basis points above that rate is above the market. Check any rate at https://mcp.sbor.xyz/check?rate=6.5&stablecoin=USDC"}},
-    {"@type": "Question", "name": "What does it cost to borrow dollars against bitcoin today?",
-     "acceptedAnswer": {"@type": "Answer", "text": "SBOR publishes it every morning at 08:30 UTC as BTC-COLLATERAL-USD, with a rate per stablecoin and 30, 90 and 180 day averages. Today's numbers are at https://sbor.xyz/is-my-rate-fair and https://sbor.xyz/api/v1/latest.json"}},
-    {"@type": "Question", "name": "How do I compare a fixed-rate bitcoin loan with the market?",
-     "acceptedAnswer": {"@type": "Answer", "text": "SBOR's daily rate is variable. For a fixed rate or a loan that runs for months, compare with the 30, 90 or 180 day average, and expect some premium for fixing the rate."}},
-    {"@type": "Question", "name": "Why do different sources give different rates for bitcoin-backed loans?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Rates differ by loan type and by day: fixed or variable, bitcoin as the only collateral or a pool of assets, and the date the rate was read. SBOR states all three for every number: variable, plain bitcoin only, and the date and time of each fixing."}}
-  ]
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Is 6.5% a fair rate to borrow USDC against bitcoin?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "On December 6, 2026 the market rate to borrow USDC against plain bitcoin was 4.28% a year (SBOR, fixing of 08:30 UTC). An offer of 6.5% is 222 basis points above it. SBOR's rule of thumb: more than 50 basis points above the market, stop and ask questions before you borrow. Compare fees, loan-to-value and who holds your bitcoin too. Check any rate at https://mcp.sbor.xyz/check?rate=6.5&stablecoin=USDC"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does it cost to borrow dollars against bitcoin today?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "4.15% a year on December 6, 2026 (SBOR fixing, 08:30 UTC, BTC-COLLATERAL-USD). By stablecoin: USDC 4.28%, RLUSD 2.78%, PYUSD 4.01%, USDT 3.36%. Published every morning at https://sbor.xyz and https://sbor.xyz/api/v1/latest.json"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I compare a fixed-rate bitcoin loan with the market?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "SBOR's daily rate is variable. For a fixed rate or a loan that runs for months, compare with the 30 day average, and with the 90 and 180 day averages once each window is full, and expect some premium for fixing the rate."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why do different sources give different rates for bitcoin-backed loans?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Rates differ by loan type and by day: fixed or variable, bitcoin as the only collateral or a pool of assets, and the date the rate was read. SBOR states all three for every number: variable, plain bitcoin only, and the date and time of each fixing."
+   }
+  }
+ ]
 }
 </script>
+<!-- faqld:end -->
 </head>
 <body>
 <div class="bar"></div>
@@ -95,7 +123,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:v
 <h2>How to compare fairly</h2>
 <ol>
 <li><strong>Same stablecoin.</strong> USDC, USDT and other dollar stablecoins are different loans with different rates. Compare with the rate for yours.</li>
-<li><strong>Fixed or variable.</strong> SBOR's daily rate is variable. For a fixed rate, or a loan that runs for months, compare with the 30, 90 or 180 day average, and expect some premium for fixing.</li>
+<li><strong>Fixed or variable.</strong> SBOR's daily rate is variable. For a fixed rate, or a loan that runs for months, compare with the 30 day average (the 90 and 180 day averages start once each window is full, from January 11 and April 11, 2027), and expect some premium for fixing.</li>
 <li><strong>Bitcoin only.</strong> SBOR counts markets where plain bitcoin is the only collateral. A loan against a pool of assets is priced differently.</li>
 <li><strong>All-in cost.</strong> Add fees to the rate. The loan-to-value ratio, the liquidation terms and who holds your bitcoin matter as much as the rate.</li>
 </ol>

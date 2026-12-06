@@ -1,7 +1,13 @@
 # SBOR
 
-**Every lending venue in Bitcoin DeFi quotes its own rate. SBOR publishes the
-market rate, read from contract state on Ethereum, Base, Arc, Arbitrum, BNB Chain and Stacks.**
+**SBOR, the Standard Bitcoin Offered Rate, is the daily reference rate for
+borrowing dollars against bitcoin, read from the lending contracts on Ethereum,
+Base, Arc, Arbitrum, BNB Chain and Stacks, and posted on five chains.**
+
+Today's rate: [sbor.xyz](https://sbor.xyz) ·
+[latest.json](https://sbor.xyz/api/v1/latest.json) ·
+[latest.txt](https://sbor.xyz/latest.txt) ·
+check an offer: [is my rate fair?](https://sbor.xyz/is-my-rate-fair)
 
 A single venue's number cannot tell anyone, human or agent, whether the rate
 they are offered is fair. SBOR, the Standard Bitcoin Offered Rate, is a benchmark

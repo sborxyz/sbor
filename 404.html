@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>try{var t=localStorage.getItem("sbor-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F1F2ED;--ink:#131A1F;--soft:#5C646B;--accent:#1D4E6B;--rule:#CBCFC4}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#12171B;--ink:#E7E9E4;--soft:#9AA2A8;--accent:#7FB3D1;--rule:#2A3339;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#12171B;--ink:#E7E9E4;--soft:#9AA2A8;--accent:#7FB3D1;--rule:#2A3339;color-scheme:dark}
+.theme{float:right;font:inherit;font-size:15px;line-height:1;background:none;border:1px solid var(--rule);color:var(--soft);padding:5px 9px;cursor:pointer}
+.theme:hover{color:var(--ink)}
+.theme:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "IBM Plex Sans",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 24px 64px}
+.mark{font:500 13px/1 "IBM Plex Mono",ui-monospace,Menlo,monospace;letter-spacing:.08em;color:var(--soft);text-decoration:none}
+.bar{height:6px;background:var(--accent);margin:0 0 40px}
+h1{font-weight:600;font-size:34px;line-height:1.2;margin:18px 0 10px}
+.lead{font-size:19px;margin:0 0 28px}
+h2{font-size:20px;font-weight:600;margin:36px 0 8px;scroll-margin-top:16px}
+a{color:var(--accent)}
+p{margin:0 0 16px}
+ol,ul{padding-left:22px;margin:0 0 16px}
+li{margin:0 0 8px}
+.today{border:1px solid var(--rule);border-left:4px solid var(--accent);padding:16px 18px 2px;margin:0 0 28px}
+form{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:end;border:1px solid var(--rule);padding:16px 18px;margin:0 0 12px}
+label{display:flex;flex-direction:column;font-size:14px;color:var(--soft);gap:4px}
+input,select{font:inherit;font-size:16px;padding:7px 9px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);min-width:0}
+input{width:110px}
+button.go{font:inherit;font-weight:600;font-size:16px;padding:8px 16px;border:1px solid var(--accent);background:var(--accent);color:var(--paper);cursor:pointer}
+.mono{font:14px/1.5 "IBM Plex Mono",ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.small{font-size:14px;color:var(--soft)}
+dt{font-weight:600;margin:18px 0 4px}
+dd{margin:0 0 8px}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:var(--soft);font-size:14px}
+@media (max-width:560px){h1{font-size:28px}}
+</style>
+<title>Page not found · SBOR</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+</head>
+<body>
+<div class="bar"></div>
+<main>
+<a class="mark" href="/">SBOR · STANDARD BITCOIN OFFERED RATE</a>
+<article>
+<h1>This page does not exist.</h1>
+<p class="lead">The address may be old or mistyped. Here is today's rate instead.</p>
+<div class="today">
+<p id="snapshot"><!-- snapshot:start -->SBOR fixing of December 6, 2026, 08:30 UTC: borrowing dollars against plain bitcoin costs 4.15% a year (BTC-COLLATERAL-USD), and supplying earns 3.24%. By stablecoin: USDC 4.28%, RLUSD 2.78%, PYUSD 4.01%, USDT 3.36%. 30 day average: 4.85%. Read from 16 markets on 6 chains where lenders have supplied $1.9B; 15 of them carry weight in today's rate. SBOR has published every day since September 1, 2026, and this headline since October 14, 2026. Effective annual rates, read from lending contract state. Cite as: SBOR, <a href="https://sbor.xyz/">sbor.xyz</a>. Check an offer: <a href="/is-my-rate-fair">is my rate fair?</a> Plain text: <a href="/latest.txt">latest.txt</a>. Data: <a href="/api/v1/latest.json">latest.json</a>.<!-- snapshot:end --></p>
+</div>
+<p><a href="/">Go to sbor.xyz</a> · <a href="/is-my-rate-fair">Check a rate you were offered</a> · <a href="/#uses">What you can do with SBOR</a></p>
+</article>
+<footer><a href="/">sbor.xyz</a> · <a href="/llms.txt">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · contact@sbor.xyz</footer>
+</main>
+</body>
+</html>

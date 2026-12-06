@@ -13,7 +13,7 @@ const MONTHS = ["January","February","March","April","May","June",
                 "July","August","September","October","November","December"];
 function longDate(iso){
   const [y,m,d] = iso.split("-").map(Number);
-  return `${d} ${MONTHS[m-1]} ${y}`;
+  return `${MONTHS[m-1]} ${d}, ${y}`;
 }
 
 const latest  = JSON.parse(readFileSync("api/v1/latest.json", "utf8"));
@@ -34,9 +34,23 @@ const L = [];
 L.push(`SBOR WEEKLY RATE REPORT`);
 L.push(`Week ending ${longDate(today)}`);
 L.push(``);
-L.push(`Benchmark lending rates for Stacks, read from contract state.`);
-L.push(`Full data and methodology: https://sbor.xyz`);
+L.push(`The daily reference rate for borrowing dollars against bitcoin,`);
+L.push(`read from the lending contracts. Full data and methodology: https://sbor.xyz`);
 L.push(``);
+/* The headline first, BTC-COLLATERAL-USD, with its week-over-week change. */
+const H = latest.bitcoinCollateralUsd;
+if (H && typeof H.borrow === "number"){
+  const pH = prior?.btcCollateralUsd?.b;
+  const wowH = typeof pH === "number" ? `, ${sign(H.borrow - pH)} pts on the week` : "";
+  L.push(`SBOR HEADLINE, BTC-COLLATERAL-USD (dollars borrowed against bitcoin)`);
+  L.push(`  Borrow ${H.borrow.toFixed(2)}%, supply ${H.supply.toFixed(2)}%${wowH}.`);
+  const subs = Object.entries(H.subRates || {}).filter(([, v]) => typeof v?.borrow === "number");
+  if (subs.length) L.push(`  By stablecoin: ${subs.map(([k, v]) => `${k.replace("BTC-COLLATERAL-", "")} ${v.borrow.toFixed(2)}%`).join(", ")}.`);
+  const t30 = H.termAverages?.d30;
+  if (t30 && typeof t30.borrow === "number") L.push(`  30 day average: ${t30.borrow.toFixed(2)}%.`);
+  L.push(``);
+  L.push(`SBOR STACKS INDICES`);
+}
 L.push(`--------------------------------------------------------------`);
 L.push(`${pad("INDEX",10)} ${rpad("BORROW",8)} ${rpad("SUPPLY",8)} ${rpad("SPREAD",8)}${prior ? "  WoW BORROW" : ""}`);
 L.push(`--------------------------------------------------------------`);
@@ -112,12 +126,13 @@ if (withProtocolYield.length){
 L.push(`--------------------------------------------------------------`);
 L.push(`ABOUT SBOR`);
 L.push(``);
-L.push(`SBOR publishes benchmark lending rates for Bitcoin DeFi. Every`);
-L.push(`lending venue quotes its own rate; SBOR publishes the market rate.`);
-L.push(`On Stacks, one borrow rate and one supply rate per currency,`);
-L.push(`weighted by market depth and read directly from contract state`);
-L.push(`rather than from any venue's published figure. On Base, Ethereum`);
-L.push(`and Arc, what it costs to borrow USDC against bitcoin.`);
+L.push(`SBOR is the daily reference rate for borrowing dollars against`);
+L.push(`bitcoin. Every lending venue quotes its own rate; SBOR publishes`);
+L.push(`the market rate, weighted by market size and read directly from`);
+L.push(`contract state rather than from any venue's published figure. The`);
+L.push(`headline, BTC-COLLATERAL-USD, covers every dollar stablecoin lent`);
+L.push(`against plain bitcoin. On Stacks, where it started, SBOR also`);
+L.push(`publishes one borrow and one supply rate per currency.`);
 L.push(``);
 L.push(`Use it as a yardstick. Borrowing above SBOR means paying more than`);
 L.push(`the market. Supplying below it means earning less.`);
@@ -171,6 +186,20 @@ const cover = Object.entries(latest.indices).map(([label, ix]) => {
   return `<li style="margin-bottom:4px"><strong>${label}</strong> ${venues.length} ${venues.length===1?"venue":"venues"}, largest ${(largest*100).toFixed(0)}% of depth, total $${(depth/1e6).toFixed(1)}M</li>`;
 }).join("");
 
+/* The headline, BTC-COLLATERAL-USD, above the Stacks table. */
+const headBlock = (H && typeof H.borrow === "number") ? (() => {
+  const pH = prior?.btcCollateralUsd?.b;
+  const wowH = typeof pH === "number" ? ` <span style="color:${SOFT}">(${sign(H.borrow - pH)} pts on the week)</span>` : "";
+  const subs = Object.entries(H.subRates || {}).filter(([, v]) => typeof v?.borrow === "number")
+    .map(([k, v]) => `${k.replace("BTC-COLLATERAL-", "")} ${v.borrow.toFixed(2)}%`).join(", ");
+  const t30 = H.termAverages?.d30;
+  return `<p style="margin:0 0 4px"><strong>SBOR headline, BTC-COLLATERAL-USD</strong> <span style="color:${SOFT}">dollars borrowed against bitcoin</span></p>
+  <p style="margin:0 0 4px">Borrow <span style="${mono};color:${AC}">${H.borrow.toFixed(2)}%</span>, supply <span style="${mono}">${H.supply.toFixed(2)}%</span>${wowH}</p>
+  ${subs ? `<p style="margin:0 0 4px;color:${SOFT};font-size:14px">By stablecoin: ${subs}.</p>` : ""}
+  ${t30 && typeof t30.borrow === "number" ? `<p style="margin:0 0 4px;color:${SOFT};font-size:14px">30 day average: ${t30.borrow.toFixed(2)}%.</p>` : ""}
+  <p style="margin:18px 0 6px"><strong>SBOR Stacks indices</strong></p>`;
+})() : "";
+
 const poxLine = latest.poxReference
   ? `<p style="margin:0 0 18px"><strong>Bitcoin staking yield</strong> <span style="${mono};color:${AC}">${latest.poxReference.apy.toFixed(2)}%</span><span style="color:${SOFT}">, paid in bitcoin to STX stackers, cycle ${latest.poxReference.cycle}. A staking yield, not a lending rate.</span></p>`
   : "";
@@ -180,6 +209,7 @@ const html = `<div style="background:${P};color:${INK};font-family:'IBM Plex San
   <div style="color:${SOFT};font-size:14px;margin-top:2px">Weekly rate report &middot; week ending ${longDate(today)}</div>
   <hr style="border:none;border-top:1px solid ${RL};margin:18px 0">
 
+  ${headBlock}
   <table style="border-collapse:collapse;width:100%;margin-bottom:18px">
     <tr style="color:${SOFT};font-size:13px">
       ${td("Index")}${td("Borrow","text-align:right")}${td("Supply","text-align:right")}${td("Spread","text-align:right")}${prior ? td("WoW borrow","text-align:right") : ""}
@@ -208,11 +238,12 @@ const html = `<div style="background:${P};color:${INK};font-family:'IBM Plex San
 
   <p style="margin:0 0 8px"><strong>About SBOR</strong></p>
   <p style="color:${SOFT};font-size:14px;margin:0 0 12px">
-    SBOR publishes benchmark lending rates for Bitcoin DeFi. Every lending venue quotes
-    its own rate; SBOR publishes the market rate. On Stacks, one borrow rate and one
-    supply rate per currency, weighted by market depth and read directly from contract
-    state rather than from any venue's published figure. On Base, Ethereum and Arc, what
-    it costs to borrow USDC against bitcoin.
+    SBOR is the daily reference rate for borrowing dollars against bitcoin. Every lending
+    venue quotes its own rate; SBOR publishes the market rate, weighted by market size and
+    read directly from contract state rather than from any venue's published figure. The
+    headline, BTC-COLLATERAL-USD, covers every dollar stablecoin lent against plain
+    bitcoin. On Stacks, where it started, SBOR also publishes one borrow and one supply
+    rate per currency.
   </p>
   <p style="color:${SOFT};font-size:14px;margin:0 0 12px">
     Use it as a yardstick. Borrowing above SBOR means paying more than the market.
