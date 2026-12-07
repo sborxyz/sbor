@@ -1,34 +1,40 @@
 SBOR WEEKLY RATE REPORT
-Week ending 30 November 2026
+Week ending December 7, 2026
 
-Benchmark lending rates for Stacks, read from contract state.
-Full data and methodology: https://sbor.xyz
+The daily reference rate for borrowing dollars against bitcoin,
+read from the lending contracts. Full data and methodology: https://sbor.xyz
 
+SBOR HEADLINE, BTC-COLLATERAL-USD (dollars borrowed against bitcoin)
+  Borrow 4.28%, supply 3.57%, -0.19 pts on the week.
+  By stablecoin: USDC 4.43%, RLUSD 2.69%, PYUSD 4.20%, USDT 3.36%.
+  30 day average: 4.77%.
+
+SBOR STACKS INDICES
 --------------------------------------------------------------
 INDEX        BORROW   SUPPLY   SPREAD  WoW BORROW
 --------------------------------------------------------------
-SBOR-USD      2.68%    0.87% 1.81 pts  +0.06 pts
-SBOR-BTC      1.28%    0.85% 0.43 pts  -0.03 pts
-SBOR-STX      1.80%    1.01% 0.79 pts  +0.03 pts
+SBOR-USD      1.99%    0.46% 1.53 pts  -0.69 pts
+SBOR-BTC      1.27%    0.81% 0.46 pts  -0.01 pts
+SBOR-STX      1.70%    0.84% 0.86 pts  -0.10 pts
 --------------------------------------------------------------
 
-Compared with the fixing of 23 November 2026.
+Compared with the fixing of November 30, 2026.
 
 COVERAGE
-  SBOR-USD   2 venues  largest  65% of depth  total $15.7M
-  SBOR-BTC   1 venue   largest 100% of depth  total $13.5M
-  SBOR-STX   1 venue   largest  63% of depth  total $5.1M
+  SBOR-USD   2 venues  largest  65% of depth  total $15.6M
+  SBOR-BTC   1 venue   largest 100% of depth  total $11.3M
+  SBOR-STX   1 venue   largest  60% of depth  total $4.4M
 
 CONSTITUENTS
   SBOR-USD
-    Zest V2 USDCx          borrow   3.49%  supply   1.26%  weight  65.3%
-    Granite USDCx          borrow   1.15%  supply   0.14%  weight  31.9%
-    Zest V2 USDh           borrow   1.33%  supply   0.00%  weight   2.8%
+    Zest V2 USDCx          borrow   2.55%  supply   0.67%  weight  65.1%
+    Granite USDCx          borrow   0.91%  supply   0.07%  weight  32.1%
+    Zest V2 USDh           borrow   1.43%  supply   0.00%  weight   2.8%
   SBOR-BTC
-    Zest V2 sBTC           borrow   1.28%  supply   0.85%  weight 100.0%
+    Zest V2 sBTC           borrow   1.27%  supply   0.81%  weight 100.0%
   SBOR-STX
-    Zest V2 stSTX          borrow   0.78%  supply   0.02%  weight  63.1%
-    Zest V2 STX            borrow   3.55%  supply   2.70%  weight  36.9%
+    Zest V2 stSTX          borrow   0.75%  supply   0.02%  weight  59.5%
+    Zest V2 STX            borrow   3.10%  supply   2.05%  weight  40.5%
 
 EXCLUDED FROM THE FIXING
   sBTC: Bitcoin protocol yield via dual stacking, paid on enrolment.
@@ -38,12 +44,13 @@ EXCLUDED FROM THE FIXING
 --------------------------------------------------------------
 ABOUT SBOR
 
-SBOR publishes benchmark lending rates for Bitcoin DeFi. Every
-lending venue quotes its own rate; SBOR publishes the market rate.
-On Stacks, one borrow rate and one supply rate per currency,
-weighted by market depth and read directly from contract state
-rather than from any venue's published figure. On Base, Ethereum
-and Arc, what it costs to borrow USDC against bitcoin.
+SBOR is the daily reference rate for borrowing dollars against
+bitcoin. Every lending venue quotes its own rate; SBOR publishes
+the market rate, weighted by market size and read directly from
+contract state rather than from any venue's published figure. The
+headline, BTC-COLLATERAL-USD, covers every dollar stablecoin lent
+against plain bitcoin. On Stacks, where it started, SBOR also
+publishes one borrow and one supply rate per currency.
 
 Use it as a yardstick. Borrowing above SBOR means paying more than
 the market. Supplying below it means earning less.
