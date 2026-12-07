@@ -1,16 +1,10 @@
-SBOR post drafts, fixing 2026-12-06T08:30:50Z
-Compared with 2026-12-05
+SBOR post drafts, fixing 2026-12-07T08:31:00Z
+Compared with 2026-12-06
 
-1 thing worth saying. Pick one. Do not post more than one a day.
+Nothing moved enough to be worth posting.
 
---- 1. PoX cycle 147 to 148 (143 chars)
-
-Reward cycle 148 settled.
-
-9.22 BTC paid to STX stackers, against 522,930,962 STX locked.
-
-SBOR-PoX: 10.22% to 10.53%.
-
-sbor.xyz
-
-Check the numbers against the site before posting. Never state a cause.
+Thresholds: a rate moving 25 bps, the staking yield moving 50 bps or
+changing cycle, an index appearing or dropping out, utilization
+crossing 80% or 20% in either direction, an inversion, or a term
+average publishing. A level that has not moved since yesterday is
+not news and is deliberately not flagged.
