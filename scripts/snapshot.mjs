@@ -12,7 +12,7 @@
  * Rates tab, written as one dated sentence people and assistants can quote,
  * and it is never hidden. The same run writes the page title and description
  * with the date and rate, the structured data (JSON-LD), the hero's stamp and
- * numbers, the "Today" block at the top of llms.txt, the 404 page and the
+ * numbers, the "Cite this rate" line, the "Today" block at the top of llms.txt, the 404 page and the
  * sitemap dates. It also writes the day's values into the page's other number
  * slots (the headline rates, SOFR, SBOR-PoX, the developer example), which
  * the script fills for people but a crawler would otherwise read as 0.00 or
@@ -62,6 +62,15 @@ export function snapshotText(d){
   }
   parts.push(`SBOR has published every day since ${longDay(st.first)}, and this headline since ${longDay(st.head)}. Effective annual rates, read from lending contract state.`);
   return esc(parts.join(" ")) + ' Cite as: SBOR, <a href="https://sbor.xyz/">sbor.xyz</a>. Check an offer: <a href="/is-my-rate-fair">is my rate fair?</a> Plain text: <a href="/latest.txt">latest.txt</a>. Data: <a href="/api/v1/latest.json">latest.json</a>.';
+}
+
+/* The "Cite this rate" line on the homepage: one dated sentence to paste into
+   a document, a post or a contract draft, with the source and the licence. */
+export function citeText(d){
+  const { day } = whenOf(d);
+  const head = d.bitcoinCollateralUsd;
+  if (!head || !pct(head.borrow)) return esc(`SBOR (Standard Bitcoin Offered Rate), fixing of ${day}: the headline BTC-COLLATERAL-USD is not published in this fixing. https://sbor.xyz, CC BY 4.0.`);
+  return esc(`SBOR (Standard Bitcoin Offered Rate), BTC-COLLATERAL-USD, fixing of ${day}: ${pct(head.borrow)} to borrow dollars against bitcoin, ${pct(head.supply)} to supply. https://sbor.xyz, CC BY 4.0.`);
 }
 
 /* The page title and description carry the date and the rate, the way the
@@ -261,6 +270,7 @@ if (import.meta.url === `file://${process.argv[1]}`){
     h = withValues(withSnapshot(h, snapshotText(d)), d);
     h = withHead(h, d);
     h = withStamp(h, d);
+    h = between(h, "<!-- cite:start -->", "<!-- cite:end -->", citeText(d));
     return between(h, "<!-- jsonld:start -->", "<!-- jsonld:end -->", homeLd(d));
   });
   update("is-my-rate-fair.html", (h, d) => between(withFair(h, fairText(d)), "<!-- faqld:start -->", "<!-- faqld:end -->", fairLd(d)));

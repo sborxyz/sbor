@@ -31,6 +31,13 @@ label{display:flex;flex-direction:column;font-size:14px;color:var(--soft);gap:4p
 input,select{font:inherit;font-size:16px;padding:7px 9px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);min-width:0}
 input{width:110px}
 button.go{font:inherit;font-weight:600;font-size:16px;padding:8px 16px;border:1px solid var(--accent);background:var(--accent);color:var(--paper);cursor:pointer}
+.result{border:1px solid var(--rule);border-left:4px solid var(--accent);padding:14px 18px 4px;margin:0 0 16px}
+.result p{margin:0 0 12px}
+.result .rk{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--soft);margin-bottom:6px}
+.result.refused{border-left-color:var(--soft)}
+.result .rv{font-size:18px;font-weight:600}
+.result details{margin:0 0 12px}
+.result summary{cursor:pointer;color:var(--accent);font-size:15px;margin-bottom:8px}
 .mono{font:14px/1.5 "IBM Plex Mono",ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
 .small{font-size:14px;color:var(--soft)}
 dt{font-weight:600;margin:18px 0 4px}
@@ -112,12 +119,13 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:v
 </div>
 
 <h2>Check your rate</h2>
-<form action="https://mcp.sbor.xyz/check" method="get">
+<form id="check" action="https://mcp.sbor.xyz/check" method="get">
   <label>Rate offered (%)<input name="rate" type="text" inputmode="decimal" required placeholder="6.5"></label>
   <label>Stablecoin<select name="stablecoin"><option>USDC</option><option>USDT</option><option>RLUSD</option><option>PYUSD</option><option>USD1</option><option value="USD">Any dollar</option></select></label>
   <label>I would<select name="side"><option value="borrow">borrow</option><option value="supply">lend</option></select></label>
   <button class="go" type="submit">Check</button>
 </form>
+<div class="result" id="result" role="status" aria-live="polite" hidden></div>
 <p class="small">Or open it directly, which also works for AI assistants that can open a web page: <span class="mono"><a href="https://mcp.sbor.xyz/check?rate=6.5&amp;stablecoin=USDC">mcp.sbor.xyz/check?rate=6.5&amp;stablecoin=USDC</a></span></p>
 
 <h2>How to compare fairly</h2>
@@ -151,6 +159,48 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:v
   function label(){var l=now()==="dark"?"Switch to light theme":"Switch to dark theme";b.setAttribute("aria-label",l);b.title=l;}
   b.addEventListener("click",function(){var n=now()==="dark"?"light":"dark";document.documentElement.setAttribute("data-theme",n);try{localStorage.setItem("sbor-theme",n)}catch(e){}label();});
   label();
+})();
+</script>
+<script>
+/* Shows the check's answer on this page. The answer comes from the same check
+   AI agents use (mcp.sbor.xyz/check, which runs the MCP server's compare_rate),
+   word for word. If it cannot be reached, the form opens that page instead. */
+(function(){
+  var f=document.getElementById("check"), out=document.getElementById("result");
+  if(!f||!out||!window.fetch||!window.URLSearchParams)return;
+  function esc(x){return String(x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+  function run(params, push){
+    var q=new URLSearchParams(params); q.set("format","json");
+    var plain=new URLSearchParams(params); plain.delete("format");
+    var link="https://mcp.sbor.xyz/check?"+plain.toString();
+    out.hidden=false; out.className="result"; out.innerHTML="<p>Checking against today's fixing…</p>";
+    fetch("https://mcp.sbor.xyz/check?"+q.toString(),{headers:{accept:"application/json"}})
+      .then(function(r){return r.json()})
+      .then(function(j){
+        var body=j.verdict||j.refused||j.error;
+        if(!body)throw new Error("empty");
+        var head=j.rate!=null?j.rate+"% to "+(j.side==="supply"?"lend":"borrow")+", compared with "+j.benchmark:"Rate check";
+        out.className="result"+(j.verdict?"":" refused");
+        var ls=String(body).split(/\n+/).filter(Boolean), main=ls.slice(0,2), more=ls.slice(2);
+        out.innerHTML='<div class="rk">'+esc(head)+'</div>'+main.map(function(l,i){return '<p'+(i===0?' class="rv"':'')+'>'+esc(l)+'</p>'}).join("")+
+          (more.length?'<details><summary>How this was checked</summary>'+more.map(function(l){return "<p>"+esc(l)+"</p>"}).join("")+'</details>':"")+
+          '<p class="small">Source: SBOR, the same check AI agents use. <a href="'+esc(link)+'">Plain text version</a>. Not financial advice.</p>';
+        if(push&&history.replaceState){history.replaceState(null,"","?"+plain.toString()+"#check")}
+      })
+      .catch(function(){window.location.href=link});
+  }
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    var p={}; new FormData(f).forEach(function(v,k){p[k]=String(v).trim()});
+    run(p,true);
+  });
+  /* A shared link such as /is-my-rate-fair?rate=6.5&stablecoin=USDC runs the check on arrival. */
+  var u=new URLSearchParams(location.search);
+  if(u.get("rate")){
+    ["rate","stablecoin","side"].forEach(function(k){var el=f.elements[k];if(el&&u.get(k))el.value=u.get(k)});
+    var p={}; u.forEach(function(v,k){if(["rate","stablecoin","side"].indexOf(k)>=0)p[k]=v});
+    run(p,false);
+  }
 })();
 </script>
 </body>

@@ -283,6 +283,11 @@ p.tnote{font-size:13px;color:var(--ink-soft);margin:10px 0 0}
 p.snapshot{font-size:14px;color:var(--ink-soft);margin:8px 0 0}
 .fixing p.answer{font-size:14px;line-height:1.55;color:var(--ink-soft);margin:18px 0 0;max-width:860px}
 .fixing p.answer a{color:var(--accent)}
+.cite{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:14px 0 0;max-width:860px;border:1px solid var(--rule);border-left:3px solid var(--accent);padding:10px 12px}
+.cite-k{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft)}
+.cite code{flex:1 1 420px;font:13px/1.5 "IBM Plex Mono",ui-monospace,Menlo,monospace;color:var(--ink);overflow-wrap:anywhere}
+.cite-b{font:inherit;font-size:13px;padding:4px 12px;border:1px solid var(--rule);background:none;color:var(--ink);cursor:pointer}
+.cite-b:hover{border-color:var(--accent)}
 .fixing h2.hl{font-size:clamp(19px,2.4vw,25px);font-weight:450;line-height:1.35}
 .wp h2.wp-title{font-weight:600;font-size:34px;line-height:1.2;margin:0 0 6px}
 @media (max-width:560px){.wp h2.wp-title{font-size:28px}}
@@ -472,6 +477,11 @@ a{color:var(--accent)}
     </div>
     <p class="sofrtop" id="hd-sofr" hidden></p>
     <p class="answer" id="snapshot" lang="en"><!-- snapshot:start -->SBOR fixing of December 7, 2026, 08:31 UTC: borrowing dollars against plain bitcoin costs 4.28% a year (BTC-COLLATERAL-USD), and supplying earns 3.57%. By stablecoin: USDC 4.43%, RLUSD 2.69%, PYUSD 4.20%, USDT 3.36%. 30 day average: 4.77%. Read from 16 markets on 6 chains where lenders have supplied $1.8B; 15 of them carry weight in today's rate. SBOR has published every day since September 1, 2026, and this headline since October 14, 2026. Effective annual rates, read from lending contract state. Cite as: SBOR, <a href="https://sbor.xyz/">sbor.xyz</a>. Check an offer: <a href="/is-my-rate-fair">is my rate fair?</a> Plain text: <a href="/latest.txt">latest.txt</a>. Data: <a href="/api/v1/latest.json">latest.json</a>.<!-- snapshot:end --></p>
+    <div class="cite" lang="en">
+      <span class="cite-k">Cite this rate</span>
+      <code id="cite-text"><!-- cite:start -->SBOR (Standard Bitcoin Offered Rate), BTC-COLLATERAL-USD, fixing of December 7, 2026: 4.28% to borrow dollars against bitcoin, 3.57% to supply. https://sbor.xyz, CC BY 4.0.<!-- cite:end --></code>
+      <button type="button" class="cite-b" id="cite-copy">Copy</button>
+    </div>
   </div>
   <section id="hd-subs-sec">
     <div class="sec-h"><div><h2 id="hd-sub-h"></h2></div><p id="hd-sub-p"></p></div>
@@ -2186,6 +2196,18 @@ document.getElementById("wp-chkBtn").addEventListener("click", function(){
       out.textContent = same ? "Matches: this is the stamped paper." : "Does not match: sha256 " + hex;
     }).catch(function(e){ out.className = "bad"; out.textContent = "Could not check: " + e.message; });
 });
+})();
+</script>
+<script>
+(function(){
+  var b=document.getElementById("cite-copy"), t=document.getElementById("cite-text");
+  if(!b||!t)return;
+  b.addEventListener("click",function(){
+    var txt=t.textContent.trim();
+    function done(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy"},1600)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){sel()})}else sel();
+    function sel(){var r=document.createRange();r.selectNodeContents(t);var s=window.getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Press Cmd+C"}
+  });
 })();
 </script>
 </body>
