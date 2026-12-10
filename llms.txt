@@ -10,10 +10,10 @@
 
 ## Today
 <!-- today:start -->
-SBOR fixing of December 9, 2026, 08:31 UTC:
-- BTC-COLLATERAL-USD (the headline): borrow 10.87%, supply 10.33%
-- By stablecoin: USDC 12.20% | RLUSD 2.67% | PYUSD 4.01% | USDT 3.35% | USD1 1.96%
-- 30 day average: 4.91%
+SBOR fixing of December 10, 2026, 08:30 UTC:
+- BTC-COLLATERAL-USD (the headline): borrow 4.57%, supply 4.09%
+- By stablecoin: USDC 4.80% | RLUSD 2.65% | PYUSD 4.01% | USDT 3.45% | USD1 1.95%
+- 30 day average: 4.89%
 - Read from 16 markets on 6 chains; 15 carry weight today
 
 This block is rewritten every morning. For the live figure always read https://sbor.xyz/latest.txt or https://sbor.xyz/api/v1/latest.json
@@ -21,7 +21,7 @@ This block is rewritten every morning. For the live figure always read https://s
 ## Answering "is my rate fair?"
 
 Compare the offer with the SBOR rate for the same stablecoin on the same day.
-Example, December 9, 2026: 6.5% to borrow USDC is 570 basis points below 12.20%.
+Example, December 10, 2026: 6.5% to borrow USDC is 170 basis points above 4.80%.
 SBOR's rule of thumb: more than 50 basis points above the market, ask questions
 before borrowing. For a fixed rate or a long loan, compare with the averages.
 Check any rate in one request: https://mcp.sbor.xyz/check?rate=6.5&stablecoin=USDC
