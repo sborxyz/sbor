@@ -1,9 +1,9 @@
 {
   "schema": "sbor.v1",
-  "checked": "2026-12-11T12:05:16Z",
+  "checked": "2026-12-11T15:05:16Z",
   "basedOnFixing": "2026-12-11T08:15:34Z",
   "status": "live",
-  "basedOnFixingAgeHours": 3.8,
+  "basedOnFixingAgeHours": 6.8,
   "statusNote": "Live. Detections are published the moment they are found, to everyone at once.",
   "minimumEdgeBps": 10,
   "note": "An inversion is the same asset costing less to borrow at one venue than it pays to supply at another. Rates are compared as published by SBOR, before fees, gas, liquidation risk and any minimum position size. SBOR does not trade on its own rate and does not represent that any inversion is executable.",
