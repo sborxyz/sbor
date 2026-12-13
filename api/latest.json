@@ -7,7 +7,7 @@
     "sbor.btc",
     "sbor.stx"
   ],
-  "fixing": "2026-12-12T08:29:02Z",
+  "fixing": "2026-12-13T08:30:49Z",
   "methodologyVersion": "1.14.0",
   "isDailyFixing": true,
   "basis": "APY, continuously compounded. Zest and Granite both publish nominal annual rates, converted here to a single effective basis so constituents are comparable. Each market also carries its nominal figure.",
@@ -64,9 +64,9 @@
       "label": "SBOR-USD",
       "currency": "USD",
       "headline": "What money costs in dollars on Stacks.",
-      "borrow": 2.25,
-      "supply": 0.61,
-      "allInSupply": 0.61,
+      "borrow": 2.24,
+      "supply": 0.6,
+      "allInSupply": 0.6,
       "allInSupplyDiffers": false,
       "venues": [
         "Zest V2",
@@ -77,12 +77,12 @@
         {
           "venue": "Zest V2",
           "asset": "USDCx",
-          "borrow": 2.95,
-          "supply": 0.9,
-          "utilization": 61.98,
-          "nominalBorrow": 2.91,
-          "nominalSupply": 0.9,
-          "depthUsd": 10155707,
+          "borrow": 2.94,
+          "supply": 0.89,
+          "utilization": 61.72,
+          "nominalBorrow": 2.9,
+          "nominalSupply": 0.89,
+          "depthUsd": 10156197,
           "depthSource": "contract",
           "phaseIn": 1,
           "weight": 0.6509
@@ -101,16 +101,16 @@
         {
           "venue": "Zest V2",
           "asset": "USDh",
-          "borrow": 1.27,
+          "borrow": 1.23,
           "supply": 0,
-          "utilization": 21.41,
-          "nominalBorrow": 1.26,
+          "utilization": 20.7,
+          "nominalBorrow": 1.22,
           "nominalSupply": 0,
-          "depthUsd": 436878,
+          "depthUsd": 436881,
           "depthSource": "contract",
           "depthCheck": {
             "source": "DefiLlama",
-            "depthUsd": 353092
+            "depthUsd": 357222
           },
           "phaseIn": 1,
           "weight": 0.028
@@ -118,8 +118,8 @@
       ],
       "termAverages": {
         "d30": {
-          "borrow": 2.58,
-          "supply": 0.81,
+          "borrow": 2.55,
+          "supply": 0.79,
           "methodologyVersions": [
             "1.13.0",
             "1.14.0"
@@ -128,7 +128,7 @@
         },
         "d90": {
           "borrow": 2.67,
-          "supply": 0.84,
+          "supply": 0.83,
           "methodologyVersions": [
             "1.9.0",
             "1.10.0",
@@ -148,8 +148,8 @@
       "currency": "BTC",
       "headline": "What it costs to borrow sBTC on Stacks.",
       "borrow": 1.26,
-      "supply": 0.78,
-      "allInSupply": 0.78,
+      "supply": 0.79,
+      "allInSupply": 0.79,
       "allInSupplyDiffers": false,
       "allInSupplyIncomplete": true,
       "allInSupplyNote": "One or more constituents carry protocol yield that has no programmatic source today, so it is not included in this figure. allInSupply therefore equals the lending rate and understates what a supplier receives. See the market entries for which assets are affected.",
@@ -162,16 +162,16 @@
           "venue": "Zest V2",
           "asset": "sBTC",
           "borrow": 1.26,
-          "supply": 0.78,
-          "utilization": 70.35,
+          "supply": 0.79,
+          "utilization": 70.63,
           "nominalBorrow": 1.25,
-          "nominalSupply": 0.78,
+          "nominalSupply": 0.79,
           "protocolYieldSource": "Bitcoin protocol yield via dual stacking, paid on enrolment",
-          "depthUsd": 11527266,
+          "depthUsd": 11695319,
           "depthSource": "contract",
           "depthCheck": {
             "source": "DefiLlama",
-            "depthUsd": 3450942
+            "depthUsd": 3431572
           },
           "phaseIn": 1,
           "weight": 1
@@ -196,57 +196,57 @@
       "label": "SBOR-STX",
       "currency": "STX",
       "headline": "What money costs in STX on Stacks.",
-      "borrow": 1.86,
-      "supply": 0.9,
-      "allInSupply": 4.45,
+      "borrow": 1.85,
+      "supply": 0.89,
+      "allInSupply": 4.42,
       "allInSupplyDiffers": true,
       "venues": [
         "Zest V2"
       ],
-      "largestConstituentWeight": 0.544,
+      "largestConstituentWeight": 0.5403,
       "markets": [
         {
           "venue": "Zest V2",
           "asset": "stSTX",
           "borrow": 0.89,
           "supply": 0.03,
-          "utilization": 5.48,
+          "utilization": 5.5,
           "nominalBorrow": 0.89,
           "nominalSupply": 0.03,
           "protocolYield": 6.52,
           "protocolYieldSource": "PoX staking yield on the underlying, derived by StackingDAO from PoX reward claims net of pool commission",
-          "depthUsd": 1997400,
+          "depthUsd": 2038157,
           "depthSource": "contract",
           "depthCheck": {
             "source": "DefiLlama",
-            "depthUsd": 1878655
+            "depthUsd": 1868783
           },
-          "stxPerStstx": 1.20198,
+          "stxPerStstx": 1.202262,
           "phaseIn": 1,
-          "weight": 0.544
+          "weight": 0.5403
         },
         {
           "venue": "Zest V2",
           "asset": "STX",
-          "borrow": 3.01,
-          "supply": 1.94,
-          "utilization": 72.22,
-          "nominalBorrow": 2.97,
-          "nominalSupply": 1.92,
-          "depthUsd": 1674325,
+          "borrow": 2.98,
+          "supply": 1.91,
+          "utilization": 71.54,
+          "nominalBorrow": 2.94,
+          "nominalSupply": 1.89,
+          "depthUsd": 1734367,
           "depthSource": "contract",
           "depthCheck": {
             "source": "DefiLlama",
-            "depthUsd": 466498
+            "depthUsd": 493901
           },
           "phaseIn": 1,
-          "weight": 0.456
+          "weight": 0.4597
         }
       ],
       "termAverages": {
         "d30": {
-          "borrow": 1.85,
-          "supply": 1.01,
+          "borrow": 1.83,
+          "supply": 0.99,
           "methodologyVersions": [
             "1.13.0",
             "1.14.0"
@@ -254,8 +254,8 @@
           "carried": []
         },
         "d90": {
-          "borrow": 1.89,
-          "supply": 0.94,
+          "borrow": 1.88,
+          "supply": 0.93,
           "methodologyVersions": [
             "1.9.0",
             "1.10.0",
@@ -278,7 +278,7 @@
     "period": "one reward cycle, about two weeks",
     "cyclesPerYear": 25.03,
     "annualisation": "Bitcoin paid over one reward cycle divided by STX locked, annualized over the cycles in a year.",
-    "apy": 10.62,
+    "apy": 10.64,
     "cycle": 148,
     "measurement": 2,
     "cycleStartBurnBlock": 976850,
@@ -286,7 +286,7 @@
     "cycleStartApprox": "2026-11-21",
     "cycleEndApprox": "2026-12-06",
     "cycleLengthBlocks": 2100,
-    "cycleYieldPct": 0.4042,
+    "cycleYieldPct": 0.4049,
     "btcPaid": 9.224875,
     "stxLocked": 522930962,
     "stxPerBtc": 232664.56,
@@ -294,7 +294,7 @@
     "stxPerBtcBuy": 234310.81,
     "crossSpreadBps": 142,
     "crossNote": "Quoted in both directions and midpointed. Price impact always costs the taker, so a one sided quote would be an execution price and systematically below true mid rather than noisy around it.",
-    "stxPerBtcSmoothed": 229142.54,
+    "stxPerBtcSmoothed": 229542.33,
     "crossWindowDays": 7,
     "rateSource": "Bitflow",
     "rateQuoteImpactBps": 15,
@@ -307,64 +307,64 @@
     "effectiveFrom": "2026-10-14",
     "notice": "https://github.com/sborxyz/sbor/blob/main/METHODOLOGY-1.13.0.md",
     "note": "What it costs to borrow dollars against bitcoin: every eligible market lending a dollar stablecoin against plain 1:1 bitcoin, priced by its own interest rate model, read from contract state, weighted by what is supplied times its phase-in. Markets added under methodology 1.13.0 entered at zero weight on 14 October 2026 and reach full weight over 30 days, so the rate glides rather than steps. depthUsd counts every market in full; weightedDepthUsd is what carries weight today. A rate per stablecoin is published once $25M or more of it is weighted in. Withheld when markets that could not be read carried a quarter or more of its weight when last read. continuity records that weight per market.",
-    "borrow": 4.35,
-    "supply": 3.72,
-    "nominalBorrow": 4.26,
-    "utilization": 82.65,
-    "depthUsd": 1854605758,
-    "weightedDepthUsd": 1705852589,
+    "borrow": 4.31,
+    "supply": 3.68,
+    "nominalBorrow": 4.22,
+    "utilization": 82.44,
+    "depthUsd": 1863211172,
+    "weightedDepthUsd": 1713619475,
     "constituents": 16,
     "venues": 3,
     "chains": 5,
-    "largestConstituentWeight": 0.6701,
+    "largestConstituentWeight": 0.6649,
     "subRates": {
       "BTC-COLLATERAL-USDC": {
-        "borrow": 4.51,
-        "supply": 3.85,
-        "nominalBorrow": 4.41,
-        "utilization": 81.97,
-        "depthUsd": 1609353242,
-        "weightedDepthUsd": 1460600073,
+        "borrow": 4.47,
+        "supply": 3.81,
+        "nominalBorrow": 4.37,
+        "utilization": 81.78,
+        "depthUsd": 1614152909,
+        "weightedDepthUsd": 1464561212,
         "markets": 5,
         "venues": 2,
         "chains": 4,
-        "largestConstituentWeight": 0.7826
+        "largestConstituentWeight": 0.778
       },
       "BTC-COLLATERAL-RLUSD": {
-        "borrow": 2.65,
-        "supply": 2.27,
-        "nominalBorrow": 2.62,
-        "utilization": 84.84,
-        "depthUsd": 78952305,
-        "weightedDepthUsd": 78952305,
+        "borrow": 2.71,
+        "supply": 2.39,
+        "nominalBorrow": 2.67,
+        "utilization": 88.59,
+        "depthUsd": 78921010,
+        "weightedDepthUsd": 78921010,
         "markets": 3,
         "venues": 1,
         "chains": 1,
-        "largestConstituentWeight": 0.509
+        "largestConstituentWeight": 0.5092
       },
       "BTC-COLLATERAL-PYUSD": {
         "borrow": 4.18,
         "supply": 3.75,
         "nominalBorrow": 4.09,
-        "utilization": 89.6,
-        "depthUsd": 99983601,
-        "weightedDepthUsd": 99983601,
+        "utilization": 89.68,
+        "depthUsd": 99904928,
+        "weightedDepthUsd": 99904928,
         "markets": 2,
         "venues": 1,
         "chains": 1,
-        "largestConstituentWeight": 0.98
+        "largestConstituentWeight": 0.9809
       },
       "BTC-COLLATERAL-USDT": {
-        "borrow": 3.3,
-        "supply": 2.82,
-        "nominalBorrow": 3.25,
-        "utilization": 85.59,
-        "depthUsd": 57272073,
-        "weightedDepthUsd": 57272073,
+        "borrow": 3.06,
+        "supply": 2.42,
+        "nominalBorrow": 3.01,
+        "utilization": 79.2,
+        "depthUsd": 61191479,
+        "weightedDepthUsd": 61191479,
         "markets": 4,
         "venues": 2,
         "chains": 2,
-        "largestConstituentWeight": 0.7976
+        "largestConstituentWeight": 0.793
       }
     },
     "depegGuard": "applied",
@@ -375,10 +375,10 @@
         "collateral": "cbBTC",
         "loan": "USDC",
         "group": "USDC",
-        "borrow": 4.82,
+        "borrow": 4.8,
         "supply": 4.13,
-        "nominalBorrow": 4.71,
-        "utilization": 85.94,
+        "nominalBorrow": 4.69,
+        "utilization": 86.25,
         "lltv": 86,
         "fee": 0,
         "marketId": "0x9103c3b4e834476c9a62ea009ba2c884ee42e94e6e314a26f04d312434191836",
@@ -388,11 +388,11 @@
         "eligibleFrom": null,
         "source": "contract",
         "loanPrice": 0.9999,
-        "collateralVsBtc": 1.0003,
+        "collateralVsBtc": 1.001,
         "phaseIn": 1,
-        "weight": 0.6701,
-        "depthUsd": 1143094978,
-        "borrowedUsd": 982425673
+        "weight": 0.6649,
+        "depthUsd": 1139377663,
+        "borrowedUsd": 982764502
       },
       {
         "chain": "Ethereum",
@@ -400,10 +400,10 @@
         "collateral": "cbBTC",
         "loan": "USDC",
         "group": "USDC",
-        "borrow": 3.43,
-        "supply": 2.88,
-        "nominalBorrow": 3.37,
-        "utilization": 84.33,
+        "borrow": 3.32,
+        "supply": 2.71,
+        "nominalBorrow": 3.26,
+        "utilization": 81.87,
         "lltv": 86,
         "fee": 0,
         "marketId": "0x64d65c9a2d91c36d56fbc42d69e979335320169b3df63bf92789e2c8883fcc64",
@@ -413,11 +413,11 @@
         "eligibleFrom": null,
         "source": "contract",
         "loanPrice": 0.9999,
-        "collateralVsBtc": 1.0003,
+        "collateralVsBtc": 1.001,
         "phaseIn": 1,
-        "weight": 0.1364,
-        "depthUsd": 232681467,
-        "borrowedUsd": 196223039
+        "weight": 0.1402,
+        "depthUsd": 240210589,
+        "borrowedUsd": 196650544
       },
       {
         "chain": "Ethereum",
@@ -425,10 +425,10 @@
         "collateral": "WBTC",
         "loan": "USDC",
         "group": "USDC",
-        "borrow": 3.42,
-        "supply": 2.86,
-        "nominalBorrow": 3.36,
-        "utilization": 84.07,
+        "borrow": 3.38,
+        "supply": 2.83,
+        "nominalBorrow": 3.32,
+        "utilization": 83.93,
         "lltv": 86,
         "fee": 0,
         "marketId": "0x3a85e619751152991742810df6ec69ce473daef99e28a64ab2340d7b7ccfee49",
@@ -438,11 +438,11 @@
         "eligibleFrom": null,
         "source": "contract",
         "loanPrice": 0.9999,
-        "collateralVsBtc": 0.9993,
+        "collateralVsBtc": 1.0008,
         "phaseIn": 1,
-        "weight": 0.0457,
-        "depthUsd": 77978267,
-        "borrowedUsd": 65557162
+        "weight": 0.0456,
+        "depthUsd": 78132389,
+        "borrowedUsd": 65578616
       },
       {
         "chain": "Arc",
@@ -453,10 +453,10 @@
         "flags": [
           "borrowerIncentive"
         ],
-        "borrow": 1.13,
-        "supply": 0.55,
-        "nominalBorrow": 1.12,
-        "utilization": 48.98,
+        "borrow": 1.06,
+        "supply": 0.51,
+        "nominalBorrow": 1.05,
+        "utilization": 48.73,
         "lltv": 86,
         "fee": 0,
         "marketId": "0xc2db905f174e5defcce01d321b09f15f78856a36a21b90cc7e1abbc29225815d",
@@ -467,8 +467,8 @@
         "source": "contract",
         "phaseIn": 1,
         "weight": 0,
-        "depthUsd": 148753169,
-        "borrowedUsd": 72852597
+        "depthUsd": 149591697,
+        "borrowedUsd": 72897475
       },
       {
         "chain": "Ethereum",
@@ -479,7 +479,7 @@
         "borrow": 3.3,
         "supply": 2.95,
         "nominalBorrow": 3.25,
-        "utilization": 89.61,
+        "utilization": 89.7,
         "lltv": 86,
         "fee": 0,
         "marketId": "0x15bb2a6af0c909eed19fb1f2ceeead34ecbdcba626de752c6b09389ee14eec32",
@@ -489,11 +489,11 @@
         "eligibleFrom": "2026-10-14",
         "source": "contract",
         "loanPrice": 0.9999,
-        "collateralVsBtc": 0.999,
+        "collateralVsBtc": 1.0023,
         "phaseIn": 1,
-        "weight": 0.022,
-        "depthUsd": 37588592,
-        "borrowedUsd": 33682404
+        "weight": 0.0219,
+        "depthUsd": 37555317,
+        "borrowedUsd": 33686148
       },
       {
         "chain": "Ethereum",
@@ -504,7 +504,7 @@
         "borrow": 4.2,
         "supply": 3.78,
         "nominalBorrow": 4.11,
-        "utilization": 90.08,
+        "utilization": 90.07,
         "lltv": 86,
         "fee": 0,
         "marketId": "0xe51f9aaad25d0e755429cf77076b3c2d37cb1228ed81f8a5482f2102c220eef5",
@@ -513,12 +513,12 @@
         "inBtcCollateralUsdcToday": false,
         "eligibleFrom": "2026-10-14",
         "source": "contract",
-        "loanPrice": 0.9997,
-        "collateralVsBtc": 0.999,
+        "loanPrice": 0.9996,
+        "collateralVsBtc": 1.0023,
         "phaseIn": 1,
-        "weight": 0.0574,
-        "depthUsd": 97984643,
-        "borrowedUsd": 88261200
+        "weight": 0.0572,
+        "depthUsd": 98000107,
+        "borrowedUsd": 88271559
       },
       {
         "chain": "Ethereum",
@@ -526,10 +526,10 @@
         "collateral": "WBTC",
         "loan": "USDT",
         "group": "USDT",
-        "borrow": 3.34,
-        "supply": 2.87,
-        "nominalBorrow": 3.29,
-        "utilization": 86.01,
+        "borrow": 3.1,
+        "supply": 2.45,
+        "nominalBorrow": 3.05,
+        "utilization": 79.44,
         "lltv": 86,
         "fee": 0,
         "marketId": "0xa921ef34e2fc7a27ccc50ae7e4b154e16c9799d3387076c421423ef52ac4df99",
@@ -538,12 +538,12 @@
         "inBtcCollateralUsdcToday": false,
         "eligibleFrom": "2026-10-14",
         "source": "contract",
-        "loanPrice": 0.9993,
-        "collateralVsBtc": 0.9993,
+        "loanPrice": 0.9994,
+        "collateralVsBtc": 1.0008,
         "phaseIn": 1,
-        "weight": 0.0268,
-        "depthUsd": 45677434,
-        "borrowedUsd": 39288388
+        "weight": 0.0283,
+        "depthUsd": 48525065,
+        "borrowedUsd": 38547363
       },
       {
         "chain": "Ethereum",
@@ -551,10 +551,10 @@
         "collateral": "WBTC",
         "loan": "RLUSD",
         "group": "RLUSD",
-        "borrow": 2.03,
-        "supply": 1.63,
-        "nominalBorrow": 2.01,
-        "utilization": 80.83,
+        "borrow": 2.14,
+        "supply": 1.88,
+        "nominalBorrow": 2.11,
+        "utilization": 88.12,
         "lltv": 86,
         "fee": 0,
         "marketId": "0xa128dddc761075df9a9a60689f3a41a989b245aad506352c509c0c3a76a9ec6b",
@@ -564,11 +564,11 @@
         "eligibleFrom": "2026-10-14",
         "source": "contract",
         "loanPrice": 0.9999,
-        "collateralVsBtc": 0.9993,
+        "collateralVsBtc": 1.0008,
         "phaseIn": 1,
-        "weight": 0.0236,
-        "depthUsd": 40186579,
-        "borrowedUsd": 32482800
+        "weight": 0.0235,
+        "depthUsd": 40188493,
+        "borrowedUsd": 35412328
       },
       {
         "chain": "Ethereum",
@@ -576,10 +576,10 @@
         "collateral": "cbBTC",
         "loan": "USDT",
         "group": "USDT",
-        "borrow": 3.3,
-        "supply": 2.84,
-        "nominalBorrow": 3.24,
-        "utilization": 86.47,
+        "borrow": 3.06,
+        "supply": 2.44,
+        "nominalBorrow": 3.01,
+        "utilization": 79.96,
         "lltv": 86,
         "fee": 0,
         "marketId": "0x4fe72543c5c95cd6b5f3cb516cd235ba882e2e705fe3424db6f99dfe5811d0d3",
@@ -588,12 +588,12 @@
         "inBtcCollateralUsdcToday": false,
         "eligibleFrom": "2026-10-14",
         "source": "contract",
-        "loanPrice": 0.9993,
-        "collateralVsBtc": 1.0003,
+        "loanPrice": 0.9994,
+        "collateralVsBtc": 1.001,
         "phaseIn": 1,
-        "weight": 0.0051,
-        "depthUsd": 8623236,
-        "borrowedUsd": 7456886
+        "weight": 0.0056,
+        "depthUsd": 9549325,
+        "borrowedUsd": 7635450
       },
       {
         "chain": "Ethereum",
@@ -601,10 +601,10 @@
         "collateral": "cbBTC",
         "loan": "RLUSD",
         "group": "RLUSD",
-        "borrow": 3.34,
-        "supply": 2.31,
-        "nominalBorrow": 3.28,
-        "utilization": 69.49,
+        "borrow": 3.24,
+        "supply": 2.25,
+        "nominalBorrow": 3.19,
+        "utilization": 69.66,
         "lltv": 86,
         "fee": 0,
         "marketId": "0xffd010618ed3cb39bb2c5de0e3e58d3d2ec9f52187a180f29723c31756a939bc",
@@ -614,11 +614,11 @@
         "eligibleFrom": "2026-10-14",
         "source": "contract",
         "loanPrice": 0.9999,
-        "collateralVsBtc": 1.0003,
+        "collateralVsBtc": 1.001,
         "phaseIn": 1,
         "weight": 0.0007,
-        "depthUsd": 1177134,
-        "borrowedUsd": 817994
+        "depthUsd": 1177201,
+        "borrowedUsd": 820011
       },
       {
         "chain": "Ethereum",
@@ -626,10 +626,10 @@
         "collateral": "WBTC",
         "loan": "USDT",
         "group": "USDT",
-        "borrow": 3.35,
-        "supply": 2.88,
-        "nominalBorrow": 3.29,
-        "utilization": 86.08,
+        "borrow": 3.12,
+        "supply": 2.47,
+        "nominalBorrow": 3.07,
+        "utilization": 79.66,
         "lltv": 86,
         "fee": 0,
         "marketId": "0x3c5a244b778095e1e1b2e44b7c2ecc9bf4fda9cd85cc22740e09205a7a4bf510",
@@ -638,12 +638,12 @@
         "inBtcCollateralUsdcToday": false,
         "eligibleFrom": "2026-10-14",
         "source": "contract",
-        "loanPrice": 0.9993,
-        "collateralVsBtc": 0.9993,
+        "loanPrice": 0.9994,
+        "collateralVsBtc": 1.0008,
         "phaseIn": 1,
-        "weight": 0.001,
-        "depthUsd": 1738666,
-        "borrowedUsd": 1496646
+        "weight": 0.0011,
+        "depthUsd": 1884315,
+        "borrowedUsd": 1501052
       },
       {
         "chain": "Ethereum",
@@ -652,9 +652,9 @@
         "loan": "PYUSD",
         "group": "PYUSD",
         "borrow": 3.2,
-        "supply": 2.11,
+        "supply": 2.22,
         "nominalBorrow": 3.15,
-        "utilization": 66.33,
+        "utilization": 69.7,
         "lltv": 86,
         "fee": 0,
         "marketId": "0xd8a8e6667f58aa9229e8979bd619742b1660ee856c200a93e407dbccb7222323",
@@ -663,12 +663,12 @@
         "inBtcCollateralUsdcToday": false,
         "eligibleFrom": "2026-10-14",
         "source": "contract",
-        "loanPrice": 0.9997,
-        "collateralVsBtc": 1.0003,
+        "loanPrice": 0.9996,
+        "collateralVsBtc": 1.001,
         "phaseIn": 1,
-        "weight": 0.0012,
-        "depthUsd": 1998958,
-        "borrowedUsd": 1325986
+        "weight": 0.0011,
+        "depthUsd": 1904821,
+        "borrowedUsd": 1327733
       },
       {
         "chain": "Arbitrum",
@@ -678,8 +678,8 @@
         "group": "USDC",
         "borrow": 4.23,
         "supply": 3.7,
-        "nominalBorrow": 4.15,
-        "utilization": 87.51,
+        "nominalBorrow": 4.14,
+        "utilization": 87.72,
         "lltv": 86,
         "fee": 0,
         "marketId": "0xe6392ff19d10454b099d692b58c361ef93e31af34ed1ef78232e07c78fe99169",
@@ -689,11 +689,11 @@
         "eligibleFrom": "2026-10-14",
         "source": "contract",
         "loanPrice": 0.9999,
-        "collateralVsBtc": 0.9997,
+        "collateralVsBtc": 1.0008,
         "phaseIn": 1,
         "weight": 0.0011,
-        "depthUsd": 1836011,
-        "borrowedUsd": 1606662
+        "depthUsd": 1831222,
+        "borrowedUsd": 1606415
       },
       {
         "chain": "BNB Chain",
@@ -707,7 +707,7 @@
         "borrow": 1.95,
         "supply": 1.56,
         "nominalBorrow": 1.93,
-        "utilization": 89,
+        "utilization": 89.06,
         "lltv": 70,
         "fee": 10,
         "marketId": "0xd9c00925089bfdfa28fd1e9ee734da1461d0b1b9bed9647f6e7ec5acb9d20fc6",
@@ -716,12 +716,12 @@
         "inBtcCollateralUsdcToday": false,
         "eligibleFrom": "2026-10-14",
         "source": "contract",
-        "loanPrice": 0.9988,
-        "collateralVsBtc": 0.9995,
+        "loanPrice": 0.9987,
+        "collateralVsBtc": 1.0002,
         "phaseIn": 1,
-        "weight": 0.0042,
-        "depthUsd": 7087695,
-        "borrowedUsd": 6308049
+        "weight": 0.0041,
+        "depthUsd": 7086540,
+        "borrowedUsd": 6311409
       },
       {
         "chain": "BNB Chain",
@@ -732,10 +732,10 @@
         "flags": [
           "synthetic"
         ],
-        "borrow": 3.71,
+        "borrow": 3.7,
         "supply": 2.96,
         "nominalBorrow": 3.64,
-        "utilization": 89,
+        "utilization": 89.03,
         "lltv": 86,
         "fee": 10,
         "marketId": "0xae82d976f5470fa4fc7c32b4f01069351874516946de7352cb783381a0e94d14",
@@ -744,12 +744,12 @@
         "inBtcCollateralUsdcToday": false,
         "eligibleFrom": "2026-10-14",
         "source": "contract",
-        "loanPrice": 1.0002,
-        "collateralVsBtc": 0.9995,
+        "loanPrice": 1.0001,
+        "collateralVsBtc": 1.0002,
         "phaseIn": 1,
         "weight": 0.0011,
-        "depthUsd": 1956842,
-        "borrowedUsd": 1741602
+        "depthUsd": 1954307,
+        "borrowedUsd": 1739964
       },
       {
         "chain": "BNB Chain",
@@ -757,10 +757,10 @@
         "collateral": "BTCB",
         "loan": "USDT",
         "group": "USDT",
-        "borrow": 1.62,
-        "supply": 0.92,
-        "nominalBorrow": 1.6,
-        "utilization": 63.21,
+        "borrow": 1.55,
+        "supply": 0.88,
+        "nominalBorrow": 1.54,
+        "utilization": 63.29,
         "lltv": 80,
         "fee": 10,
         "marketId": "0x975f4cf3db16812d995f60e19bec91a96108d47429237acc8d208bc0519c5b19",
@@ -769,12 +769,12 @@
         "inBtcCollateralUsdcToday": false,
         "eligibleFrom": "2026-10-14",
         "source": "contract",
-        "loanPrice": 0.9995,
-        "collateralVsBtc": 0.9995,
+        "loanPrice": 0.9997,
+        "collateralVsBtc": 1.0002,
         "phaseIn": 1,
         "weight": 0.0007,
-        "depthUsd": 1232736,
-        "borrowedUsd": 779197
+        "depthUsd": 1232774,
+        "borrowedUsd": 780234
       },
       {
         "chain": "Stacks",
@@ -806,10 +806,10 @@
         "collateral": "WBTC",
         "loan": "USDC",
         "group": "USDC",
-        "borrow": 3.47,
-        "supply": 2.97,
-        "nominalBorrow": 3.41,
-        "utilization": 85.73,
+        "borrow": 3.38,
+        "supply": 2.81,
+        "nominalBorrow": 3.32,
+        "utilization": 83.55,
         "lltv": 86,
         "fee": 0,
         "marketId": "0x09dc9e7eb5d8fc54b2bc41d1135fd4e99057a580f680321faeb90c7a21e631c1",
@@ -819,10 +819,10 @@
         "eligibleFrom": "2026-10-14",
         "source": "contract",
         "loanPrice": 0.9999,
-        "collateralVsBtc": 0.9993,
-        "reason": "$0.26M supplied, under the $1M floor",
-        "depthUsd": 261481,
-        "borrowedUsd": 224170
+        "collateralVsBtc": 1.0008,
+        "reason": "$0.27M supplied, under the $1M floor",
+        "depthUsd": 268628,
+        "borrowedUsd": 224443
       },
       {
         "chain": "Ethereum",
@@ -842,8 +842,8 @@
         "inBtcCollateralUsdcToday": false,
         "eligibleFrom": "2026-10-14",
         "source": "contract",
-        "loanPrice": 0.9997,
-        "collateralVsBtc": 0.9993,
+        "loanPrice": 0.9996,
+        "collateralVsBtc": 1.0008,
         "reason": "$0.01M supplied, under the $1M floor",
         "depthUsd": 14619,
         "borrowedUsd": 13159
@@ -854,10 +854,10 @@
         "collateral": "WBTC",
         "loan": "USDT0",
         "group": "USDT",
-        "borrow": 2.97,
-        "supply": 2.37,
-        "nominalBorrow": 2.93,
-        "utilization": 80.02,
+        "borrow": 2.92,
+        "supply": 2.33,
+        "nominalBorrow": 2.88,
+        "utilization": 79.99,
         "lltv": 86,
         "fee": 0,
         "marketId": "0xed06d9e82d7c35ca80d3983194e15462a96202bd875800af18183321f4611868",
@@ -866,28 +866,28 @@
         "inBtcCollateralUsdcToday": false,
         "eligibleFrom": "2026-10-14",
         "source": "contract",
-        "loanPrice": 0.9989,
-        "collateralVsBtc": 0.9997,
+        "loanPrice": 0.9995,
+        "collateralVsBtc": 1.0008,
         "reason": "$0.44M supplied, under the $1M floor",
-        "depthUsd": 442508,
-        "borrowedUsd": 354079
+        "depthUsd": 442649,
+        "borrowedUsd": 354080
       }
     ],
     "continuity": [
       {
         "id": "0x9103c3b4e834476c9a62ea009ba2c884ee42e94e6e314a26f04d312434191836",
         "group": "USDC",
-        "weight": 1143094978
+        "weight": 1139377663
       },
       {
         "id": "0x64d65c9a2d91c36d56fbc42d69e979335320169b3df63bf92789e2c8883fcc64",
         "group": "USDC",
-        "weight": 232681467
+        "weight": 240210589
       },
       {
         "id": "0x3a85e619751152991742810df6ec69ce473daef99e28a64ab2340d7b7ccfee49",
         "group": "USDC",
-        "weight": 77978267
+        "weight": 78132389
       },
       {
         "id": "0xc2db905f174e5defcce01d321b09f15f78856a36a21b90cc7e1abbc29225815d",
@@ -897,62 +897,62 @@
       {
         "id": "0x15bb2a6af0c909eed19fb1f2ceeead34ecbdcba626de752c6b09389ee14eec32",
         "group": "RLUSD",
-        "weight": 37588592
+        "weight": 37555317
       },
       {
         "id": "0xe51f9aaad25d0e755429cf77076b3c2d37cb1228ed81f8a5482f2102c220eef5",
         "group": "PYUSD",
-        "weight": 97984643
+        "weight": 98000107
       },
       {
         "id": "0xa921ef34e2fc7a27ccc50ae7e4b154e16c9799d3387076c421423ef52ac4df99",
         "group": "USDT",
-        "weight": 45677434
+        "weight": 48525065
       },
       {
         "id": "0xa128dddc761075df9a9a60689f3a41a989b245aad506352c509c0c3a76a9ec6b",
         "group": "RLUSD",
-        "weight": 40186579
+        "weight": 40188493
       },
       {
         "id": "0x4fe72543c5c95cd6b5f3cb516cd235ba882e2e705fe3424db6f99dfe5811d0d3",
         "group": "USDT",
-        "weight": 8623236
+        "weight": 9549325
       },
       {
         "id": "0xffd010618ed3cb39bb2c5de0e3e58d3d2ec9f52187a180f29723c31756a939bc",
         "group": "RLUSD",
-        "weight": 1177134
+        "weight": 1177201
       },
       {
         "id": "0x3c5a244b778095e1e1b2e44b7c2ecc9bf4fda9cd85cc22740e09205a7a4bf510",
         "group": "USDT",
-        "weight": 1738666
+        "weight": 1884315
       },
       {
         "id": "0xd8a8e6667f58aa9229e8979bd619742b1660ee856c200a93e407dbccb7222323",
         "group": "PYUSD",
-        "weight": 1998958
+        "weight": 1904821
       },
       {
         "id": "0xe6392ff19d10454b099d692b58c361ef93e31af34ed1ef78232e07c78fe99169",
         "group": "USDC",
-        "weight": 1836011
+        "weight": 1831222
       },
       {
         "id": "0xd9c00925089bfdfa28fd1e9ee734da1461d0b1b9bed9647f6e7ec5acb9d20fc6",
         "group": "USD1",
-        "weight": 7087695
+        "weight": 7086540
       },
       {
         "id": "0xae82d976f5470fa4fc7c32b4f01069351874516946de7352cb783381a0e94d14",
         "group": "U",
-        "weight": 1956842
+        "weight": 1954307
       },
       {
         "id": "0x975f4cf3db16812d995f60e19bec91a96108d47429237acc8d208bc0519c5b19",
         "group": "USDT",
-        "weight": 1232736
+        "weight": 1232774
       },
       {
         "id": "sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.state-v1",
@@ -962,8 +962,8 @@
     ],
     "termAverages": {
       "d30": {
-        "borrow": 4.85,
-        "supply": 4.16,
+        "borrow": 4.83,
+        "supply": 4.14,
         "methodologyVersions": [
           "1.13.0",
           "1.14.0"
@@ -979,10 +979,10 @@
     "label": "Bitcoin-collateral USDC",
     "kind": "the USDC rate under the SBOR headline (BTC-COLLATERAL-USD), since methodology 1.13.0",
     "note": "What it costs to borrow USDC against plain bitcoin: every eligible market lending USDC (or USDCx on Stacks) against cbBTC, WBTC, cirBTC or sBTC, priced by its own interest rate model, read from contract state, weighted by what is supplied times its phase-in. Markets added under methodology 1.13.0 entered at zero weight on 14 October 2026 and reach full weight over 30 days. depthUsd counts every market in full. Withheld when markets that could not be read carried a quarter or more of its weight when last read. Recording began on 25 September 2026.",
-    "borrow": 4.51,
-    "supply": 3.85,
-    "utilization": 81.97,
-    "depthUsd": 1609353242,
+    "borrow": 4.47,
+    "supply": 3.81,
+    "utilization": 81.78,
+    "depthUsd": 1614152909,
     "markets": [
       {
         "chain": "Base",
@@ -990,10 +990,10 @@
         "collateral": "cbBTC",
         "loan": "USDC",
         "group": "USDC",
-        "borrow": 4.82,
+        "borrow": 4.8,
         "supply": 4.13,
-        "nominalBorrow": 4.71,
-        "utilization": 85.94,
+        "nominalBorrow": 4.69,
+        "utilization": 86.25,
         "lltv": 86,
         "fee": 0,
         "marketId": "0x9103c3b4e834476c9a62ea009ba2c884ee42e94e6e314a26f04d312434191836",
@@ -1003,11 +1003,11 @@
         "eligibleFrom": null,
         "source": "contract",
         "loanPrice": 0.9999,
-        "collateralVsBtc": 1.0003,
+        "collateralVsBtc": 1.001,
         "phaseIn": 1,
-        "weight": 0.7826,
-        "depthUsd": 1143094978,
-        "borrowedUsd": 982425673
+        "weight": 0.778,
+        "depthUsd": 1139377663,
+        "borrowedUsd": 982764502
       },
       {
         "chain": "Ethereum",
@@ -1015,10 +1015,10 @@
         "collateral": "cbBTC",
         "loan": "USDC",
         "group": "USDC",
-        "borrow": 3.43,
-        "supply": 2.88,
-        "nominalBorrow": 3.37,
-        "utilization": 84.33,
+        "borrow": 3.32,
+        "supply": 2.71,
+        "nominalBorrow": 3.26,
+        "utilization": 81.87,
         "lltv": 86,
         "fee": 0,
         "marketId": "0x64d65c9a2d91c36d56fbc42d69e979335320169b3df63bf92789e2c8883fcc64",
@@ -1028,11 +1028,11 @@
         "eligibleFrom": null,
         "source": "contract",
         "loanPrice": 0.9999,
-        "collateralVsBtc": 1.0003,
+        "collateralVsBtc": 1.001,
         "phaseIn": 1,
-        "weight": 0.1593,
-        "depthUsd": 232681467,
-        "borrowedUsd": 196223039
+        "weight": 0.164,
+        "depthUsd": 240210589,
+        "borrowedUsd": 196650544
       },
       {
         "chain": "Ethereum",
@@ -1040,10 +1040,10 @@
         "collateral": "WBTC",
         "loan": "USDC",
         "group": "USDC",
-        "borrow": 3.42,
-        "supply": 2.86,
-        "nominalBorrow": 3.36,
-        "utilization": 84.07,
+        "borrow": 3.38,
+        "supply": 2.83,
+        "nominalBorrow": 3.32,
+        "utilization": 83.93,
         "lltv": 86,
         "fee": 0,
         "marketId": "0x3a85e619751152991742810df6ec69ce473daef99e28a64ab2340d7b7ccfee49",
@@ -1053,11 +1053,11 @@
         "eligibleFrom": null,
         "source": "contract",
         "loanPrice": 0.9999,
-        "collateralVsBtc": 0.9993,
+        "collateralVsBtc": 1.0008,
         "phaseIn": 1,
-        "weight": 0.0534,
-        "depthUsd": 77978267,
-        "borrowedUsd": 65557162
+        "weight": 0.0533,
+        "depthUsd": 78132389,
+        "borrowedUsd": 65578616
       },
       {
         "chain": "Arc",
@@ -1068,10 +1068,10 @@
         "flags": [
           "borrowerIncentive"
         ],
-        "borrow": 1.13,
-        "supply": 0.55,
-        "nominalBorrow": 1.12,
-        "utilization": 48.98,
+        "borrow": 1.06,
+        "supply": 0.51,
+        "nominalBorrow": 1.05,
+        "utilization": 48.73,
         "lltv": 86,
         "fee": 0,
         "marketId": "0xc2db905f174e5defcce01d321b09f15f78856a36a21b90cc7e1abbc29225815d",
@@ -1082,8 +1082,8 @@
         "source": "contract",
         "phaseIn": 1,
         "weight": 0,
-        "depthUsd": 148753169,
-        "borrowedUsd": 72852597
+        "depthUsd": 149591697,
+        "borrowedUsd": 72897475
       },
       {
         "chain": "Arbitrum",
@@ -1093,8 +1093,8 @@
         "group": "USDC",
         "borrow": 4.23,
         "supply": 3.7,
-        "nominalBorrow": 4.15,
-        "utilization": 87.51,
+        "nominalBorrow": 4.14,
+        "utilization": 87.72,
         "lltv": 86,
         "fee": 0,
         "marketId": "0xe6392ff19d10454b099d692b58c361ef93e31af34ed1ef78232e07c78fe99169",
@@ -1104,11 +1104,11 @@
         "eligibleFrom": "2026-10-14",
         "source": "contract",
         "loanPrice": 0.9999,
-        "collateralVsBtc": 0.9997,
+        "collateralVsBtc": 1.0008,
         "phaseIn": 1,
         "weight": 0.0013,
-        "depthUsd": 1836011,
-        "borrowedUsd": 1606662
+        "depthUsd": 1831222,
+        "borrowedUsd": 1606415
       },
       {
         "chain": "Stacks",
@@ -1142,17 +1142,17 @@
         "asset": "USDC",
         "venue": "Aave V3, Ethereum",
         "comparableTo": "SBOR-USD",
-        "supply": 3.41,
-        "borrow": 4.54,
-        "utilization": 83.78,
-        "depthUsd": 2998515124,
+        "supply": 3.28,
+        "borrow": 4.47,
+        "utilization": 82.05,
+        "depthUsd": 3049167038,
         "depthBasis": "supplied",
         "pool": "aa70268e-4b52-42bf-a116-608b370f9501",
         "url": "https://app.aave.com/reserve-overview/?underlyingAsset=0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48&marketName=proto_mainnet_v3",
         "dataUrl": "https://defillama.com/yields/pool/aa70268e-4b52-42bf-a116-608b370f9501",
         "source": "contract",
-        "nominalBorrow": 4.44,
-        "nominalSupply": 3.35
+        "nominalBorrow": 4.37,
+        "nominalSupply": 3.23
       },
       {
         "asset": "WBTC",
@@ -1160,8 +1160,8 @@
         "comparableTo": "SBOR-BTC",
         "supply": 0,
         "borrow": 0.31,
-        "utilization": 1.95,
-        "depthUsd": 1749812255,
+        "utilization": 1.88,
+        "depthUsd": 1779883705,
         "depthBasis": "supplied",
         "pool": "7e382157-b1bc-406d-b17b-facba43b716e",
         "url": "https://app.aave.com/reserve-overview/?underlyingAsset=0x2260fac5e5542a773aa44fbcfedf7c193bc2c599&marketName=proto_mainnet_v3",
@@ -1176,8 +1176,8 @@
         "comparableTo": "SBOR-BTC",
         "supply": 0,
         "borrow": 0.27,
-        "utilization": 0.33,
-        "depthUsd": 1303606442,
+        "utilization": 0.35,
+        "depthUsd": 1327327401,
         "depthBasis": "supplied",
         "pool": "b1986007-81f3-4150-9565-94d5a4066ce4",
         "url": "https://app.aave.com/reserve-overview/?underlyingAsset=0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf&marketName=proto_mainnet_v3",
@@ -1192,8 +1192,8 @@
         "comparableTo": "SBOR-BTC",
         "supply": 0.02,
         "borrow": 0.72,
-        "utilization": 4.39,
-        "depthUsd": 163568184,
+        "utilization": 4.4,
+        "depthUsd": 166324654,
         "depthBasis": "supplied",
         "pool": "89bc7c4c-d71c-435c-ab28-56c803d51320",
         "url": "https://app.aave.com/reserve-overview/?underlyingAsset=0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf&marketName=proto_base_v3",
@@ -1206,74 +1206,74 @@
         "asset": "USDC",
         "venue": "Aave V3, Base",
         "comparableTo": "SBOR-USD",
-        "supply": 3.3,
-        "borrow": 4.53,
-        "utilization": 81.44,
-        "depthUsd": 161202502,
+        "supply": 3.27,
+        "borrow": 4.51,
+        "utilization": 81.09,
+        "depthUsd": 161819380,
         "depthBasis": "supplied",
         "pool": "7e0661bf-8cf3-45e6-9424-31916d4c7b84",
         "url": "https://app.aave.com/reserve-overview/?underlyingAsset=0x833589fcd6edb6e08f4c7c32d4f71b54bda02913&marketName=proto_base_v3",
         "dataUrl": "https://defillama.com/yields/pool/7e0661bf-8cf3-45e6-9424-31916d4c7b84",
         "source": "contract",
-        "nominalBorrow": 4.43,
-        "nominalSupply": 3.24
+        "nominalBorrow": 4.41,
+        "nominalSupply": 3.22
       },
       {
         "asset": "UBTC",
         "venue": "HyperLend, Hyperliquid L1",
         "comparableTo": "SBOR-BTC",
-        "supply": 1.12,
-        "borrow": 2.86,
-        "utilization": 49.27,
-        "depthUsd": 5389695,
+        "supply": 1.09,
+        "borrow": 2.82,
+        "utilization": 48.7,
+        "depthUsd": 5492003,
         "depthBasis": "supplied",
         "pool": "96e6c755-2821-407b-83fb-9f8816bdac54",
         "url": "https://defillama.com/yields/pool/96e6c755-2821-407b-83fb-9f8816bdac54",
         "dataUrl": "https://defillama.com/yields/pool/96e6c755-2821-407b-83fb-9f8816bdac54",
         "source": "contract",
-        "nominalBorrow": 2.82,
-        "nominalSupply": 1.11
+        "nominalBorrow": 2.78,
+        "nominalSupply": 1.08
       },
       {
         "asset": "USDC",
         "venue": "HyperLend, Hyperliquid L1",
         "comparableTo": "SBOR-USD",
-        "supply": 5.03,
-        "borrow": 6.21,
-        "utilization": 90.53,
-        "depthUsd": 48139532,
+        "supply": 5.77,
+        "borrow": 7.09,
+        "utilization": 90.94,
+        "depthUsd": 47546903,
         "depthBasis": "supplied",
         "pool": "9d21c8a0-4ea9-4585-81a7-e3d09ab24a45",
         "url": "https://defillama.com/yields/pool/9d21c8a0-4ea9-4585-81a7-e3d09ab24a45",
         "dataUrl": "https://defillama.com/yields/pool/9d21c8a0-4ea9-4585-81a7-e3d09ab24a45",
         "source": "contract",
-        "nominalBorrow": 6.02,
-        "nominalSupply": 4.91
+        "nominalBorrow": 6.85,
+        "nominalSupply": 5.61
       },
       {
         "asset": "cbBTC",
         "venue": "Kamino, Solana",
         "comparableTo": "SBOR-BTC",
-        "supply": 0.01,
-        "borrow": 0.27,
-        "utilization": 2.46,
-        "depthUsd": 30580814,
+        "supply": 0,
+        "borrow": 0.25,
+        "utilization": 2.31,
+        "depthUsd": 31142927,
         "depthBasis": "supplied",
         "pool": "ec8af777-6c9e-440a-9a3d-355f556baa04",
         "url": "https://defillama.com/yields/pool/ec8af777-6c9e-440a-9a3d-355f556baa04",
         "dataUrl": "https://defillama.com/yields/pool/ec8af777-6c9e-440a-9a3d-355f556baa04",
         "source": "contract",
-        "nominalBorrow": 0.27,
-        "nominalSupply": 0.01
+        "nominalBorrow": 0.25,
+        "nominalSupply": 0
       },
       {
         "asset": "USDC",
         "venue": "Save, Solana",
         "comparableTo": "SBOR-USD",
-        "supply": 3.52,
-        "borrow": 6.1,
-        "utilization": 72.51,
-        "depthUsd": 19049240,
+        "supply": 3.69,
+        "borrow": 6.21,
+        "utilization": 74.63,
+        "depthUsd": 18508066,
         "depthBasis": "supplied",
         "pool": "dde4c16c-504d-470b-9404-006287ce0906",
         "url": "https://defillama.com/yields/pool/dde4c16c-504d-470b-9404-006287ce0906",
@@ -1298,17 +1298,17 @@
       "source": "Federal Reserve Bank of New York"
     },
     "prices": {
-      "btcUsd": 47529,
-      "stxUsd": 0.197174,
+      "btcUsd": 48410,
+      "stxUsd": 0.201895,
       "source": "CoinGecko"
     },
     "sbtcSupply": {
-      "sats": 113938020060,
-      "sbtc": 1139.3802006,
+      "sats": 113977011312,
+      "sbtc": 1139.77011312,
       "source": "sbtc-token contract"
     },
     "chainHeight": {
-      "burnBlockHeight": 979786,
+      "burnBlockHeight": 979952,
       "rewardCycle": 149,
       "stackedUstx": 511081739520255,
       "source": "Hiro /v2/pox"
@@ -1316,24 +1316,24 @@
     "npmDownloads": {
       "package": "sbor-mcp",
       "source": "npm registry, api.npmjs.org",
-      "lastDay": 27,
-      "lastWeek": 163,
+      "lastDay": 22,
+      "lastWeek": 125,
       "lastMonth": 946,
       "note": "A download is a machine fetching the package. It is a floor on interest, not a count of agents or of people."
     },
     "staking": {
-      "nativeStackingApy": 7.27,
+      "nativeStackingApy": 7.22,
       "stBtcApy": 2.14,
-      "liquidityCostBps": 75,
+      "liquidityCostBps": 70,
       "liquidityCostNote": "Native stacking pays more than the liquid token because the position is locked for the cycle and the issuer takes a commission. The gap is what liquidity costs.",
       "source": "StackingDAO"
     },
     "ststxMarket": {
-      "redemptionStxPerStstx": 1.20198,
+      "redemptionStxPerStstx": 1.202262,
       "marketStxPerStstx": 1.195518,
       "marketLowSide": 1.19492,
       "marketHighSide": 1.196116,
-      "discountPercent": -0.54,
+      "discountPercent": -0.56,
       "quoteSizeStstx": 1000,
       "source": "Market: Bitflow, quoted both ways at the same notional, midpoint. Redemption: StackingDAO's get-stx-per-ststx on data-stx-v2.",
       "note": "Negative discountPercent means stSTX trades below what it redeems for. Context only, never part of an index."
@@ -1345,13 +1345,13 @@
       "note": "stBTC's estimated yield minus the cost of borrowing sBTC (SBOR-BTC's borrow rate): what one turn of an stBTC-against-sBTC loop earns before leverage. A negative carry means the loop loses money. StackingDAO's stBTC figure is an estimate. Context only, never part of an index."
     },
     "stbtcRealized": {
-      "sbtcPerStbtc": 1.00586137,
+      "sbtcPerStbtc": 1.00593113,
       "since": {
         "bitcoinBlock": 967405,
         "date": "2026-09-17",
         "sbtcPerStbtc": 1.00117674
       },
-      "days": 85.9,
+      "days": 86.9,
       "realizedApy": 2.01,
       "advertisedApy": 2.14,
       "source": "get-sbtc-per-stbtc on StackingDAO's data-stbtc-v1, against its value at Bitcoin block 967,405, when stBTC's reward stream began.",
