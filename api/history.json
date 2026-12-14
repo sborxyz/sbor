@@ -43458,5 +43458,559 @@
         }
       ]
     }
+  },
+  {
+    "date": "2026-12-14",
+    "fixedAt": "2026-12-14T08:31:24Z",
+    "methodologyVersion": "1.14.0",
+    "btcUsdc": {
+      "b": 4.52,
+      "s": 3.97,
+      "u": 83.6,
+      "d": 1579176386,
+      "markets": [
+        {
+          "c": "Base",
+          "i": "0x9103c3b4",
+          "v": "Morpho",
+          "a": "cbBTC",
+          "l": "USDC",
+          "b": 4.91,
+          "s": 4.37,
+          "u": 89.21,
+          "d": 1102107875,
+          "w": 0.7703
+        },
+        {
+          "c": "Ethereum",
+          "i": "0x64d65c9a",
+          "v": "Morpho",
+          "a": "cbBTC",
+          "l": "USDC",
+          "b": 3.26,
+          "s": 2.65,
+          "u": 81.44,
+          "d": 241375449,
+          "w": 0.1687
+        },
+        {
+          "c": "Ethereum",
+          "i": "0x3a85e619",
+          "v": "Morpho",
+          "a": "WBTC",
+          "l": "USDC",
+          "b": 3.26,
+          "s": 2.65,
+          "u": 81.48,
+          "d": 80486895,
+          "w": 0.0563
+        },
+        {
+          "c": "Arc",
+          "i": "0xc2db905f",
+          "v": "Morpho",
+          "a": "cirBTC",
+          "l": "USDC",
+          "b": 1,
+          "s": 0.49,
+          "u": 48.98,
+          "d": 148377413,
+          "w": 0
+        },
+        {
+          "c": "Arbitrum",
+          "i": "0xe6392ff1",
+          "v": "Morpho",
+          "a": "WBTC",
+          "l": "USDC",
+          "b": 4.23,
+          "s": 3.72,
+          "u": 88.21,
+          "d": 1819405,
+          "w": 0.0013
+        },
+        {
+          "c": "Stacks",
+          "i": "SP3M2BYF7R",
+          "v": "Granite",
+          "a": "sBTC",
+          "l": "USDCx",
+          "b": 0.91,
+          "s": 0.07,
+          "u": 10.06,
+          "d": 5009349,
+          "w": 0.0035
+        }
+      ]
+    },
+    "btcCollateralUsd": {
+      "b": 4.35,
+      "s": 3.81,
+      "u": 84.09,
+      "d": 1828099760,
+      "wd": 1679722347,
+      "sub": {
+        "BTC-COLLATERAL-USDC": {
+          "b": 4.52,
+          "s": 3.97,
+          "d": 1579176386,
+          "wd": 1430798973
+        },
+        "BTC-COLLATERAL-RLUSD": {
+          "b": 2.7,
+          "s": 2.4,
+          "d": 78926311,
+          "wd": 78926311
+        },
+        "BTC-COLLATERAL-PYUSD": {
+          "b": 4.18,
+          "s": 3.75,
+          "d": 99842080,
+          "wd": 99842080
+        },
+        "BTC-COLLATERAL-USDT": {
+          "b": 3.05,
+          "s": 2.47,
+          "d": 61111777,
+          "wd": 61111777
+        }
+      },
+      "markets": [
+        {
+          "c": "Base",
+          "i": "0x9103c3b4",
+          "v": "Morpho",
+          "a": "cbBTC",
+          "l": "USDC",
+          "b": 4.91,
+          "s": 4.37,
+          "u": 89.21,
+          "d": 1102107875,
+          "w": 0.6561,
+          "p": 1
+        },
+        {
+          "c": "Ethereum",
+          "i": "0x64d65c9a",
+          "v": "Morpho",
+          "a": "cbBTC",
+          "l": "USDC",
+          "b": 3.26,
+          "s": 2.65,
+          "u": 81.44,
+          "d": 241375449,
+          "w": 0.1437,
+          "p": 1
+        },
+        {
+          "c": "Ethereum",
+          "i": "0x3a85e619",
+          "v": "Morpho",
+          "a": "WBTC",
+          "l": "USDC",
+          "b": 3.26,
+          "s": 2.65,
+          "u": 81.48,
+          "d": 80486895,
+          "w": 0.0479,
+          "p": 1
+        },
+        {
+          "c": "Arc",
+          "i": "0xc2db905f",
+          "v": "Morpho",
+          "a": "cirBTC",
+          "l": "USDC",
+          "b": 1,
+          "s": 0.49,
+          "u": 48.98,
+          "d": 148377413,
+          "w": 0,
+          "p": 1
+        },
+        {
+          "c": "Ethereum",
+          "i": "0x15bb2a6a",
+          "v": "Morpho",
+          "a": "kBTC",
+          "l": "RLUSD",
+          "b": 3.28,
+          "s": 2.93,
+          "u": 89.22,
+          "d": 37558173,
+          "w": 0.0224,
+          "p": 1
+        },
+        {
+          "c": "Ethereum",
+          "i": "0xe51f9aaa",
+          "v": "Morpho",
+          "a": "kBTC",
+          "l": "PYUSD",
+          "b": 4.2,
+          "s": 3.78,
+          "u": 90.07,
+          "d": 98039284,
+          "w": 0.0584,
+          "p": 1
+        },
+        {
+          "c": "Ethereum",
+          "i": "0xa921ef34",
+          "v": "Morpho",
+          "a": "WBTC",
+          "l": "USDT",
+          "b": 3.09,
+          "s": 2.5,
+          "u": 81,
+          "d": 48495107,
+          "w": 0.0289,
+          "p": 1
+        },
+        {
+          "c": "Ethereum",
+          "i": "0xa128dddc",
+          "v": "Morpho",
+          "a": "WBTC",
+          "l": "RLUSD",
+          "b": 2.15,
+          "s": 1.91,
+          "u": 88.99,
+          "d": 40190868,
+          "w": 0.0239,
+          "p": 1
+        },
+        {
+          "c": "Ethereum",
+          "i": "0x4fe72543",
+          "v": "Morpho",
+          "a": "cbBTC",
+          "l": "USDT",
+          "b": 3.03,
+          "s": 2.44,
+          "u": 80.64,
+          "d": 9500349,
+          "w": 0.0057,
+          "p": 1
+        },
+        {
+          "c": "Ethereum",
+          "i": "0xffd01061",
+          "v": "Morpho",
+          "a": "cbBTC",
+          "l": "RLUSD",
+          "b": 3.19,
+          "s": 2.26,
+          "u": 70.98,
+          "d": 1177270,
+          "w": 0.0007,
+          "p": 1
+        },
+        {
+          "c": "Ethereum",
+          "i": "0x3c5a244b",
+          "v": "Morpho",
+          "a": "WBTC",
+          "l": "USDT",
+          "b": 3.27,
+          "s": 2.84,
+          "u": 87.02,
+          "d": 1883509,
+          "w": 0.0011,
+          "p": 1
+        },
+        {
+          "c": "Ethereum",
+          "i": "0xd8a8e666",
+          "v": "Morpho",
+          "a": "cbBTC",
+          "l": "PYUSD",
+          "b": 3.19,
+          "s": 2.31,
+          "u": 72.51,
+          "d": 1802797,
+          "w": 0.0011,
+          "p": 1
+        },
+        {
+          "c": "Arbitrum",
+          "i": "0xe6392ff1",
+          "v": "Morpho",
+          "a": "WBTC",
+          "l": "USDC",
+          "b": 4.23,
+          "s": 3.72,
+          "u": 88.21,
+          "d": 1819405,
+          "w": 0.0011,
+          "p": 1
+        },
+        {
+          "c": "BNB Chain",
+          "i": "0xd9c00925",
+          "v": "Lista",
+          "a": "BTCB",
+          "l": "USD1",
+          "b": 1.95,
+          "s": 1.56,
+          "u": 89.05,
+          "d": 7087986,
+          "w": 0.0042,
+          "p": 1
+        },
+        {
+          "c": "BNB Chain",
+          "i": "0xae82d976",
+          "v": "Lista",
+          "a": "BTCB",
+          "l": "U",
+          "b": 3.69,
+          "s": 2.95,
+          "u": 88.96,
+          "d": 1955220,
+          "w": 0.0012,
+          "p": 1
+        },
+        {
+          "c": "BNB Chain",
+          "i": "0x975f4cf3",
+          "v": "Lista",
+          "a": "BTCB",
+          "l": "USDT",
+          "b": 1.48,
+          "s": 0.84,
+          "u": 63.12,
+          "d": 1232812,
+          "w": 0.0007,
+          "p": 1
+        },
+        {
+          "c": "Stacks",
+          "i": "SP3M2BYF7R",
+          "v": "Granite",
+          "a": "sBTC",
+          "l": "USDCx",
+          "b": 0.91,
+          "s": 0.07,
+          "u": 10.06,
+          "d": 5009349,
+          "w": 0.003,
+          "p": 1
+        }
+      ]
+    },
+    "SBOR-PoX": {
+      "apy": 10.73,
+      "cycle": 148,
+      "measurement": 2,
+      "cycleStart": "2026-11-21",
+      "cycleEnd": "2026-12-06",
+      "btcPaid": 9.224875,
+      "stxLocked": 522930962,
+      "stxPerBtc": 237692.33,
+      "stxPerBtcSmoothed": 231343.33
+    },
+    "ctx": {
+      "sofr": 4.15,
+      "sofrDate": "2026-12-10",
+      "btcUsd": 47108,
+      "stxUsd": 0.198283,
+      "sbtcSupply": 1138.52810528,
+      "burnBlock": 980106,
+      "nativeStacking": 5.82,
+      "stBtc": 2.36,
+      "liquidityCostBps": 79,
+      "ststxDiscount": null,
+      "stbtcCarryBps": 110,
+      "stbtcRatio": 1.00599902,
+      "stbtcRealizedApy": 2.02,
+      "npmLastDay": 28,
+      "npmLastWeek": 129
+    },
+    "external": [
+      {
+        "v": "Aave V3, Ethereum",
+        "a": "USDC",
+        "b": 4.46,
+        "s": 3.27,
+        "u": 81.91,
+        "d": 3016477831,
+        "db": "supplied",
+        "vs": "SBOR-USD"
+      },
+      {
+        "v": "Aave V3, Ethereum",
+        "a": "WBTC",
+        "b": 0.31,
+        "s": 0,
+        "u": 1.87,
+        "d": 1749201996,
+        "db": "supplied",
+        "vs": "SBOR-BTC"
+      },
+      {
+        "v": "Aave V3, Ethereum",
+        "a": "cbBTC",
+        "b": 0.27,
+        "s": 0,
+        "u": 0.35,
+        "d": 1297110534,
+        "db": "supplied",
+        "vs": "SBOR-BTC"
+      },
+      {
+        "v": "Aave V3, Base",
+        "a": "cbBTC",
+        "b": 0.72,
+        "s": 0.02,
+        "u": 4.39,
+        "d": 163632339,
+        "db": "supplied",
+        "vs": "SBOR-BTC"
+      },
+      {
+        "v": "Aave V3, Base",
+        "a": "USDC",
+        "b": 4.53,
+        "s": 3.3,
+        "u": 81.52,
+        "d": 161285009,
+        "db": "supplied",
+        "vs": "SBOR-USD"
+      },
+      {
+        "v": "HyperLend, Hyperliquid L1",
+        "a": "UBTC",
+        "b": 2.91,
+        "s": 1.16,
+        "u": 50.26,
+        "d": 5434999,
+        "db": "supplied",
+        "vs": "SBOR-BTC"
+      },
+      {
+        "v": "HyperLend, Hyperliquid L1",
+        "a": "USDC",
+        "b": 7.33,
+        "s": 5.97,
+        "u": 91.05,
+        "d": 47488287,
+        "db": "supplied",
+        "vs": "SBOR-USD"
+      },
+      {
+        "v": "Kamino, Solana",
+        "a": "cbBTC",
+        "b": 0.27,
+        "s": 0.01,
+        "u": 2.49,
+        "d": 30711606,
+        "db": "supplied",
+        "vs": "SBOR-BTC"
+      },
+      {
+        "v": "Kamino, Solana",
+        "a": "USDC",
+        "b": 5.71,
+        "s": 4.04,
+        "u": 87.14,
+        "d": 88868388,
+        "db": "supplied",
+        "vs": "SBOR-USD"
+      }
+    ],
+    "SBOR-USD": {
+      "borrow": 2.24,
+      "supply": 0.6,
+      "allInSupply": 0.6,
+      "venues": 2,
+      "largestConstituentWeight": 0.6508,
+      "depthUsd": 15597235,
+      "utilization": 43.95,
+      "markets": [
+        {
+          "v": "Zest V2",
+          "a": "USDCx",
+          "b": 2.93,
+          "s": 0.88,
+          "u": 61.57,
+          "py": null,
+          "d": 10151001,
+          "w": 0.6508
+        },
+        {
+          "v": "Granite",
+          "a": "USDCx",
+          "b": 0.91,
+          "s": 0.07,
+          "u": 10.06,
+          "py": null,
+          "d": 5009349,
+          "w": 0.3212
+        },
+        {
+          "v": "Zest V2",
+          "a": "USDh",
+          "b": 1.36,
+          "s": 0,
+          "u": 23.04,
+          "py": null,
+          "d": 436885,
+          "w": 0.028
+        }
+      ]
+    },
+    "SBOR-BTC": {
+      "borrow": 1.26,
+      "supply": 0.79,
+      "allInSupply": 0.79,
+      "venues": 1,
+      "largestConstituentWeight": 1,
+      "depthUsd": 11381102,
+      "utilization": 70.63,
+      "markets": [
+        {
+          "v": "Zest V2",
+          "a": "sBTC",
+          "b": 1.26,
+          "s": 0.79,
+          "u": 70.63,
+          "py": null,
+          "d": 11381102,
+          "w": 1
+        }
+      ]
+    },
+    "SBOR-STX": {
+      "borrow": 1.85,
+      "supply": 0.89,
+      "allInSupply": 3.61,
+      "venues": 1,
+      "largestConstituentWeight": 0.5403,
+      "depthUsd": 3705303,
+      "utilization": 35.87,
+      "markets": [
+        {
+          "v": "Zest V2",
+          "a": "stSTX",
+          "b": 0.89,
+          "s": 0.03,
+          "u": 5.5,
+          "py": 5.03,
+          "d": 2002152,
+          "w": 0.5403
+        },
+        {
+          "v": "Zest V2",
+          "a": "STX",
+          "b": 2.98,
+          "s": 1.91,
+          "u": 71.56,
+          "py": null,
+          "d": 1703151,
+          "w": 0.4597
+        }
+      ]
+    }
   }
 ]
