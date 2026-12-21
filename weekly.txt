@@ -1,40 +1,40 @@
 SBOR WEEKLY RATE REPORT
-Week ending December 14, 2026
+Week ending December 21, 2026
 
 The daily reference rate for borrowing dollars against bitcoin,
 read from the lending contracts. Full data and methodology: https://sbor.xyz
 
 SBOR HEADLINE, BTC-COLLATERAL-USD (dollars borrowed against bitcoin)
-  Borrow 4.35%, supply 3.81%, +0.07 pts on the week.
-  By stablecoin: USDC 4.52%, RLUSD 2.70%, PYUSD 4.18%, USDT 3.05%.
-  30 day average: 4.82%.
+  Borrow 4.67%, supply 4.19%, +0.32 pts on the week.
+  By stablecoin: USDC 4.88%, RLUSD 3.48%, PYUSD 4.19%, USDT 2.73%.
+  30 day average: 4.74%.
 
 SBOR STACKS INDICES
 --------------------------------------------------------------
 INDEX        BORROW   SUPPLY   SPREAD  WoW BORROW
 --------------------------------------------------------------
-SBOR-USD      2.24%    0.60% 1.64 pts  +0.25 pts
-SBOR-BTC      1.26%    0.79% 0.47 pts  -0.01 pts
-SBOR-STX      1.85%    0.89% 0.96 pts  +0.15 pts
+SBOR-USD      2.11%    0.53% 1.58 pts  -0.13 pts
+SBOR-BTC      1.26%    0.80% 0.46 pts   0.00 pts
+SBOR-STX      1.91%    0.98% 0.93 pts  +0.06 pts
 --------------------------------------------------------------
 
-Compared with the fixing of December 7, 2026.
+Compared with the fixing of December 14, 2026.
 
 COVERAGE
-  SBOR-USD   2 venues  largest  65% of depth  total $15.6M
-  SBOR-BTC   1 venue   largest 100% of depth  total $11.4M
-  SBOR-STX   1 venue   largest  54% of depth  total $3.7M
+  SBOR-USD   2 venues  largest  65% of depth  total $15.7M
+  SBOR-BTC   1 venue   largest 100% of depth  total $10.8M
+  SBOR-STX   1 venue   largest  55% of depth  total $3.5M
 
 CONSTITUENTS
   SBOR-USD
-    Zest V2 USDCx          borrow   2.93%  supply   0.88%  weight  65.1%
-    Granite USDCx          borrow   0.91%  supply   0.07%  weight  32.1%
-    Zest V2 USDh           borrow   1.36%  supply   0.00%  weight   2.8%
+    Zest V2 USDCx          borrow   2.76%  supply   0.78%  weight  65.2%
+    Granite USDCx          borrow   0.87%  supply   0.06%  weight  32.0%
+    Zest V2 USDh           borrow   1.28%  supply   0.00%  weight   2.8%
   SBOR-BTC
-    Zest V2 sBTC           borrow   1.26%  supply   0.79%  weight 100.0%
+    Zest V2 sBTC           borrow   1.26%  supply   0.80%  weight 100.0%
   SBOR-STX
-    Zest V2 stSTX          borrow   0.89%  supply   0.03%  weight  54.0%
-    Zest V2 STX            borrow   2.98%  supply   1.91%  weight  46.0%
+    Zest V2 stSTX          borrow   0.89%  supply   0.03%  weight  55.3%
+    Zest V2 STX            borrow   3.18%  supply   2.16%  weight  44.8%
 
 EXCLUDED FROM THE FIXING
   sBTC: Bitcoin protocol yield via dual stacking, paid on enrolment.
