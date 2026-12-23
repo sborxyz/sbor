@@ -1,12 +1,12 @@
 {
-  "fixing": "2026-12-22T08:30:52Z",
+  "fixing": "2026-12-23T08:30:57Z",
   "utilization": {
-    "Zest V2|USDCx": 58.06,
+    "Zest V2|USDCx": 58.37,
     "Granite|USDCx": 9.26,
     "Zest V2|USDh": 21.61,
-    "Zest V2|sBTC": 71.47,
-    "Zest V2|stSTX": 5.49,
-    "Zest V2|STX": 69.04
+    "Zest V2|sBTC": 71.68,
+    "Zest V2|stSTX": 5.5,
+    "Zest V2|STX": 68.03
   },
   "announced": {
     "poxsettled:149": "2026-12-22"

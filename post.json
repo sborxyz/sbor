@@ -1,17 +1,7 @@
 {
-  "fixing": "2026-12-22T08:30:52Z",
-  "comparedWith": "2026-12-21",
-  "top": {
-    "why": "PoX cycle 148 to 149",
-    "chars": 143,
-    "text": "Reward cycle 149 settled.\n\n9.18 BTC paid to STX stackers, against 511,031,719 STX locked.\n\nSBOR-PoX: 11.37% to 11.66%.\n\nsbor.xyz"
-  },
+  "fixing": "2026-12-23T08:30:57Z",
+  "comparedWith": "2026-12-22",
+  "top": null,
   "otherCount": 0,
-  "drafts": [
-    {
-      "why": "PoX cycle 148 to 149",
-      "chars": 143,
-      "text": "Reward cycle 149 settled.\n\n9.18 BTC paid to STX stackers, against 511,031,719 STX locked.\n\nSBOR-PoX: 11.37% to 11.66%.\n\nsbor.xyz"
-    }
-  ]
+  "drafts": []
 }
