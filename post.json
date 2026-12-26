@@ -1,7 +1,17 @@
 {
-  "fixing": "2026-12-25T08:31:20Z",
-  "comparedWith": "2026-12-24",
-  "top": null,
+  "fixing": "2026-12-26T08:30:49Z",
+  "comparedWith": "2026-12-25",
+  "top": {
+    "why": "SBOR-STX borrow moved -26 bps",
+    "chars": 145,
+    "text": "SBOR-STX borrow rate: 1.82% to 1.56%.\n\n-26 bps in a day.\n\nLowest borrow rate: Zest V2 stSTX at 0.76%, utilization 4.63%.\n\nsbor.xyz"
+  },
   "otherCount": 0,
-  "drafts": []
+  "drafts": [
+    {
+      "why": "SBOR-STX borrow moved -26 bps",
+      "chars": 145,
+      "text": "SBOR-STX borrow rate: 1.82% to 1.56%.\n\n-26 bps in a day.\n\nLowest borrow rate: Zest V2 stSTX at 0.76%, utilization 4.63%.\n\nsbor.xyz"
+    }
+  ]
 }
