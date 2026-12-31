@@ -1,12 +1,12 @@
 {
-  "fixing": "2026-12-30T08:31:23Z",
+  "fixing": "2026-12-31T08:30:59Z",
   "utilization": {
-    "Zest V2|USDCx": 59.62,
-    "Granite|USDCx": 8.86,
-    "Zest V2|USDh": 22.15,
-    "Zest V2|sBTC": 71.98,
-    "Zest V2|stSTX": 4.57,
-    "Zest V2|STX": 63.38
+    "Zest V2|USDCx": 59.96,
+    "Granite|USDCx": 8.96,
+    "Zest V2|USDh": 23.63,
+    "Zest V2|sBTC": 72.09,
+    "Zest V2|stSTX": 4.6,
+    "Zest V2|STX": 62.99
   },
   "announced": {
     "ratemove:SBOR-STX:borrow": "2026-12-26"
