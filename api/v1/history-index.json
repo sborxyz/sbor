@@ -5,6 +5,10 @@
     {
       "year": "2026",
       "path": "/api/v1/history-2026.json"
+    },
+    {
+      "year": "2027",
+      "path": "/api/v1/history-2027.json"
     }
   ]
 }
